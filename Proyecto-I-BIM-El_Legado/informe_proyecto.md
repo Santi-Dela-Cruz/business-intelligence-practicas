@@ -7,7 +7,7 @@
 
 **Informe de proyecto**
 
-**Integrantes:** Chanatasig Juan, Marlon Chimarro, Dávalos Martín.
+**Integrantes:** Chanatasig Juan, Marlon Chimarro, Dávalos Martín, De La Cruz Santiago.
 
 **Docente:** PhD. Diana Martinez
 
