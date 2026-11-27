@@ -1,27 +1,52 @@
-# Panadería "El Legado" — Business Intelligence para la hornada, la temporada y el turno de la tarde
+# Escuela Politécnica Nacional
 
-**Proyecto de Business Intelligence · Escuela Politécnica Nacional · Ingeniería en Sistemas · Primer Bimestre**
+**Facultad de Ingeniería de Sistemas · Business Intelligence · Primer Bimestre**
+
+## Panadería "El Legado"
+### Business Intelligence para la hornada, la temporada y el turno de la tarde
+
+**Informe de proyecto**
+
+**Integrantes:** Chanatasig Juan, Marlon Chimarro, Dávalos Martín.
+
+**Docente:** PhD. Diana Martinez
+
+**Fecha de entrega:** 27 de noviembre del 2026
 
 Período analizado: **16 de septiembre al 15 de noviembre de 2026** (60 días de atención)
+
 Herramientas: **PostgreSQL 16 · Pentaho Data Integration 10.2 · Power BI Desktop**
 
 ![Resumen del dashboard](docs/img/01_resumen.png)
+
+*Figura 1. Página de resumen del dashboard en Power BI.*
 
 ---
 
 ## Contenido
 
+- [Resumen](#resumen)
 1. [El negocio y el problema](#1-el-negocio-y-el-problema)
-2. [Fuentes de datos](#2-fuentes-de-datos)
-3. [Preguntas de negocio](#3-preguntas-de-negocio)
-4. [Modelo dimensional](#4-modelo-dimensional)
-5. [Proceso ETL en Pentaho](#5-proceso-etl-en-pentaho)
-6. [Implementación en PostgreSQL](#6-implementación-en-postgresql)
-7. [Resultados y consultas](#7-resultados-y-consultas)
-8. [Dashboard en Power BI](#8-dashboard-en-power-bi)
-9. [Análisis OLAP](#9-análisis-olap)
-10. [Insights y recomendaciones](#10-insights-y-recomendaciones)
-11. [Estructura del repositorio y cómo reproducirlo](#11-estructura-del-repositorio-y-cómo-reproducirlo)
+2. [Objetivos](#2-objetivos)
+3. [Fuentes de datos](#3-fuentes-de-datos)
+4. [Preguntas de negocio](#4-preguntas-de-negocio)
+5. [Metodología y herramientas](#5-metodología-y-herramientas)
+6. [Modelo dimensional](#6-modelo-dimensional)
+7. [Proceso ETL en Pentaho](#7-proceso-etl-en-pentaho)
+8. [Implementación en PostgreSQL](#8-implementación-en-postgresql)
+9. [Resultados y consultas](#9-resultados-y-consultas)
+10. [Dashboard en Power BI](#10-dashboard-en-power-bi)
+11. [Análisis OLAP](#11-análisis-olap)
+12. [Insights y recomendaciones](#12-insights-y-recomendaciones)
+13. [Conclusiones](#13-conclusiones)
+14. [Bibliografía](#14-bibliografía)
+- [Anexo. Estructura del repositorio y reproducción](#anexo-estructura-del-repositorio-y-reproducción)
+
+---
+
+## Resumen
+
+Panadería El Legado registra sus ventas y su producción a mano, y decide por costumbre cuánto hornear. Este proyecto construye una solución de Business Intelligence sobre esos registros: un proceso ETL en Pentaho limpia 7.450 filas de ventas y 1.032 de producción, las carga en un modelo dimensional en constelación en PostgreSQL y las presenta en un dashboard de Power BI. El análisis muestra que la hornada está mal repartida (unos panes sobran y otros se agotan), que la temporada de Difuntos eleva el ingreso diario un 69 % y que el turno de la tarde tiene el mismo ticket medio que la mañana, pero recibe menos clientes y menos pan disponible.
 
 ---
 
@@ -50,7 +75,23 @@ Los cuadernos tienen la información para responder las tres preguntas, pero est
 
 ---
 
-## 2. Fuentes de datos
+## 2. Objetivos
+
+### Objetivo general
+
+Diseñar e implementar una solución de Business Intelligence que transforme los registros manuales de ventas y producción de la Panadería El Legado en información para decidir la hornada diaria, la temporada de Difuntos y la continuidad del turno de la tarde.
+
+### Objetivos específicos
+
+1. **Hornada:** ajustar la producción diaria de cada pan a la demanda observada, midiendo merma y agotamiento por producto y día de la semana.
+2. **Temporada:** dimensionar la temporada de Difuntos (fechas de arranque y fin, volumen por sabor y efecto sobre la capacidad del horno).
+3. **Turno de la tarde:** evaluar su aporte al ingreso, el comportamiento de sus clientes y la disponibilidad de producto.
+4. **Datos:** construir un proceso ETL repetible que limpie, concilie y audite las dos fuentes, sin descartar filas en silencio.
+5. **Modelo y visualización:** implementar un modelo dimensional en PostgreSQL y explotarlo con consultas SQL, operaciones OLAP y un dashboard en Power BI.
+
+---
+
+## 3. Fuentes de datos
 
 | Archivo | Filas | Origen | Grano |
 |---|---|---|---|
@@ -84,7 +125,7 @@ Los cuadernos tienen la información para responder las tres preguntas, pero est
 
 ---
 
-## 3. Preguntas de negocio
+## 4. Preguntas de negocio
 
 El proyecto responde tres objetivos de análisis, cada uno ligado a una decisión concreta del dueño.
 
@@ -96,7 +137,44 @@ El proyecto responde tres objetivos de análisis, cada uno ligado a una decisió
 
 ---
 
-## 4. Modelo dimensional
+## 5. Metodología y herramientas
+
+El diseño del modelo se organiza según los cuatro pasos del enfoque dimensional de Kimball y Ross (2013):
+
+| Paso | Decisión en este proyecto |
+|---|---|
+| 1. Elegir el proceso de negocio | Venta en mostrador y horneado de la madrugada |
+| 2. Declarar el grano | Línea de producto por venta; producto (y sabor) horneado por día |
+| 3. Identificar las dimensiones | Tiempo, producto, jornada, forma de pago, promoción y sabor |
+| 4. Identificar los hechos | Cantidad, valor, valor de lista, descuento y cantidad producida |
+
+### Procedimiento
+
+| Fase | Actividad | Entregable |
+|---|---|---|
+| 1. Comprensión del negocio | Definir el problema, los objetivos y las preguntas | Secciones 1, 2 y 4 |
+| 2. Perfilado de datos | Revisar los CSV e identificar problemas de calidad | Sección 3 |
+| 3. Diseño dimensional | Definir grano, hechos y dimensiones | Sección 6 y `sql/01_modelo_dimensional.sql` |
+| 4. ETL | Cargar a staging, limpiar, rechazar y poblar el modelo | `etl/` (sección 7) |
+| 5. Validación | Conciliar conteos y verificar claves foráneas | `sql/04_scripts_del_job.sql` |
+| 6. Análisis | Responder las preguntas con SQL y OLAP | `sql/03_consultas_objetivos.sql` (secciones 9 y 11) |
+| 7. Visualización | Construir el modelo semántico, las medidas y el informe | `powerbi/` (sección 10) |
+| 8. Interpretación | Formular insights, recomendaciones y conclusiones | Secciones 12 y 13 |
+
+### Herramientas
+
+| Herramienta | Uso |
+|---|---|
+| PostgreSQL 16 | Almacenamiento de las capas `stg` y `dw`, y consultas analíticas |
+| Pentaho Data Integration 10.2 | Transformaciones y Job del proceso ETL |
+| Power BI Desktop (formato PBIP) | Modelo semántico, medidas DAX y dashboard |
+| Git y GitHub | Control de versiones del código y la documentación |
+
+---
+
+## 6. Modelo dimensional
+
+Un modelo dimensional organiza los datos en hechos medibles y dimensiones que los describen (Kimball & Ross, 2013). Se diferencia del modelo normalizado que propone Inmon (2005) para el almacén corporativo, y se eligió porque simplifica las consultas analíticas de un negocio pequeño.
 
 ### Esquema en constelación
 
@@ -164,6 +242,8 @@ erDiagram
     }
 ```
 
+*Figura 2. Esquema en constelación del modelo dimensional.*
+
 ### Granularidad
 
 | Tabla de hechos | Grano | Filas | Por qué este grano |
@@ -188,7 +268,9 @@ Las dos tablas **nunca se unen directamente**. Se comparan a través de las dime
 
 ---
 
-## 5. Proceso ETL en Pentaho
+## 7. Proceso ETL en Pentaho
+
+El diseño sigue las prácticas de ETL con área de staging y registro de rechazos (Kimball & Caserta, 2004), implementadas en Pentaho Data Integration (Casters et al., 2010; Hitachi Vantara, s. f.).
 
 El ETL está en Pentaho Data Integration y sigue dos capas: **staging** (`stg`), con el dato crudo como texto, y **data warehouse** (`dw`), con el dato limpio. Si algo falla en la limpieza, el dato original sigue disponible en staging para auditarlo.
 
@@ -202,27 +284,54 @@ CSV ──► 01_carga_staging ──► 02_dimensiones ──► 03_hecho_venta
 
 | Archivo | Qué hace | Pasos principales |
 |---|---|---|
-| `01_carga_staging.ktr` | Carga los tres CSV a staging sin transformar nada | `CSV file input` → `Table output` (×3) |
-| `02_dimensiones.ktr` | Construye la **tabla puente** de grafías y `dim_producto` | `Split field to rows` sobre las variantes del catálogo, `String operations` (minúsculas y trim), `Unique rows (HashSet)` → `stg.map_producto` (120 variantes) y `dw.dim_producto` (38 productos) |
+| `01_carga_staging.ktr` | Carga los tres CSV a staging sin limpiar nada | `CSV file input` → `Table output` (×3) |
+| `02_dimensiones.ktr` | Construye la **tabla puente** de grafías y `dim_producto` | Ver detalle abajo |
 | `03_hecho_ventas.ktr` | Limpia las ventas y carga la tabla de hechos | Ver detalle abajo |
-| `04_hecho_produccion.ktr` | Limpia la producción y carga la segunda tabla de hechos | Validación de cantidad por regex, la misma normalización de fechas, `Value mapper` de sabores, `Stream lookup` contra la tabla puente, descarte de duplicados, `Database lookup` de claves |
-| `job_el_legado.kjb` | Orquesta todo | `SQL` (limpiar destino) → las 4 transformaciones → `SQL` (validar la carga), y `Abort job` si un paso falla |
+| `04_hecho_produccion.ktr` | Limpia la producción y carga la segunda tabla de hechos | Ver detalle abajo |
+| `job_el_legado.kjb` | Orquesta todo | `limpiar_destino` → las 4 transformaciones → `validar_carga`, con `Abort job` si un paso falla |
+
+### Ejecución del Job
+
+1. `limpiar_destino` vacía staging, los hechos y `dim_producto`, para que la carga se pueda repetir.
+2. `tr_staging` copia los tres CSV a `stg`.
+3. `tr_dimensiones` genera `stg.map_producto` y `dw.dim_producto`.
+4. `tr_hecho_ventas` y `tr_hecho_produccion` cargan los hechos y los rechazos.
+5. `validar_carga` comprueba el resultado antes de declarar éxito.
+
+### Detalle de `02_dimensiones.ktr`
+
+| Flujo | Pasos |
+|---|---|
+| Tabla puente | `Table input` (`stg.catalogo`) → `Split field to rows` (separador `\|`) → `String operations` (trim y minúsculas) → `Unique rows (HashSet)` → `stg.map_producto` (120 variantes) |
+| Dimensión producto | `Table input` → `Select values` → `Modified JavaScript value` (indicadores `entra_en_produccion`, `es_pan`, `es_temporada`) → `dw.dim_producto` (38 productos) |
 
 ### Detalle de `03_hecho_ventas.ktr`
 
 | # | Paso | Problema que resuelve |
 |---|---|---|
 | 1 | `Table input` | Lee `stg.ventas` |
-| 2 | `String operations` | Espacios sobrantes en producto, bloque, valor y promoción |
-| 3–4 | `Regex Evaluation` + `Filter rows` | Separa los **431 cuadres de caja** y los envía a rechazos |
-| 5 | `Modified JavaScript Value` | Interpreta los **cuatro formatos de fecha**. Descarta el nombre del día, porque la fecha manda. |
-| 6–7 | `Replace in string` + `Select values` | Coma decimal y conversión de tipos (`valor` a BigNumber, `cantidad` a Integer) |
-| 8 | `Modified JavaScript Value` | Normaliza la jornada (`mañana`, `Manana`, `MAÑANA`…) y extrae el sabor de la observación |
-| 9 | `Stream lookup` | Traduce la grafía del cuaderno al producto canónico con `stg.map_producto` |
-| 10 | `Filter rows` | Producto desconocido, fecha inválida o **valor vacío (29)** → rechazos |
-| 11 | `Database lookup` ×6 | Obtiene las claves subrogadas de las seis dimensiones |
-| 12 | `Calculator` | `valor_lista = precio_lista × cantidad` y `descuento = valor_lista − valor` |
-| 13 | `Table output` | Carga `dw.hecho_ventas` |
+| 2 | `String operations` | Espacios sobrantes en producto, bloque, observación, promoción y valor |
+| 3 | `Regex evaluation` + `Filter rows` | Separa los **431 cuadres de caja** y los envía a rechazos |
+| 4 | `Modified JavaScript value` | Interpreta los **cuatro formatos de fecha** (descarta el nombre del día), normaliza la jornada, extrae el sabor y marca los pedidos |
+| 5 | `Replace in string` + `Select values` | Coma decimal y conversión de tipos de `valor`, `cantidad` y `linea` |
+| 6 | `Stream lookup` | Traduce la grafía del cuaderno al producto canónico con `stg.map_producto` |
+| 7 | `Filter rows` | Producto desconocido, fecha inválida o **valor vacío (29)** → rechazos |
+| 8 | `Database join` | Obtiene en una sola consulta las claves de las seis dimensiones |
+| 9 | `Calculator` | `valor_lista = precio_lista × cantidad` y `descuento = valor_lista − valor` |
+| 10 | `Unique rows (HashSet)` | Descarta las líneas duplicadas |
+| 11 | `Table output` | Carga `dw.hecho_ventas` |
+
+### Detalle de `04_hecho_produccion.ktr`
+
+| # | Paso | Problema que resuelve |
+|---|---|---|
+| 1 | `Table input` + `String operations` | Lee `stg.produccion` y recorta espacios |
+| 2 | `Unique rows (HashSet)` | Descarta las líneas duplicadas |
+| 3 | `Modified JavaScript value` | Normaliza fechas y sabores abreviados; las cantidades ilegibles o vacías quedan nulas |
+| 4 | `Database lookup` | Traduce la grafía al producto canónico con `stg.map_producto` |
+| 5 | `Filter rows` | Cantidad, fecha o producto inválidos → rechazos |
+| 6 | `Database join` | Obtiene las claves de tiempo, producto y sabor |
+| 7 | `Table output` | Carga `dw.hecho_produccion` |
 
 ### Rechazos auditables
 
@@ -237,16 +346,18 @@ Ninguna fila se descarta en silencio. Todo lo que no entra al modelo se guarda e
 | **Total** | | **469** |
 
 **Conciliación de la carga:**
-- Ventas: 7.450 filas = **6.956 cargadas** + 460 rechazadas + 34 duplicadas descartadas por la restricción `UNIQUE (id_venta, linea, id_producto)`.
+- Ventas: 7.450 filas = **6.956 cargadas** + 460 rechazadas + 34 duplicadas descartadas en el paso `Unique rows (HashSet)` (la restricción `UNIQUE (id_venta, linea, id_producto)` las respalda en la base).
 - Producción: 1.032 filas = **1.014 cargadas** + 9 rechazadas + 9 duplicadas.
 
 El último paso del Job ejecuta un bloque `DO` en PostgreSQL. Verifica los conteos esperados y que no existan claves foráneas huérfanas, y **aborta el Job** si algo no cuadra.
 
 ---
 
-## 6. Implementación en PostgreSQL
+## 8. Implementación en PostgreSQL
 
-Base de datos `el_legado` con **dos esquemas y 14 tablas**:
+El modelo se implementa con restricciones de integridad, índices y vistas de PostgreSQL (The PostgreSQL Global Development Group, s. f.).
+
+Base de datos `el_legado` con **dos esquemas, 13 tablas y una vista**:
 
 | Esquema | Tablas | Propósito |
 |---|---|---|
@@ -264,12 +375,12 @@ Decisiones de implementación:
 |---|---|
 | `sql/01_modelo_dimensional.sql` | Esquemas, tablas, restricciones, índices, carga de dimensiones fijas y vista |
 | `sql/02_carga_staging_a_dw.sql` | Carga alternativa en SQL puro, para verificar los resultados de Pentaho |
-| `sql/03_consultas_objetivos.sql` | 11 consultas de negocio y 4 consultas OLAP |
+| `sql/03_consultas_objetivos.sql` | 12 consultas de negocio y 4 consultas OLAP |
 | `sql/04_scripts_del_job.sql` | Limpieza de destino y validación de la carga que ejecuta el Job |
 
 ---
 
-## 7. Resultados y consultas
+## 9. Resultados y consultas
 
 ### Cifras generales del período
 
@@ -316,7 +427,7 @@ GROUP BY producto
 ORDER BY pct_merma;
 ```
 
-- **Costo de la merma (consulta 1.3):** el pan no vendido suma **$455,82** en dos meses, el **18,5 %** de lo que factura la categoría Pan. La merma de guaguas agrega $207,00.
+- **Costo de la merma (consulta 1.3):** el pan no vendido suma **$455,82** en dos meses, el **18,5 %** de lo que facturan los panes registrados en el cuaderno de producción. La merma de guaguas agrega $207,00.
 - **Venta perdida por quiebre de stock (consulta 1.4):** cuando un pan se agota, la demanda real queda oculta. Si se estima la demanda faltante con el percentil 75 de lo vendido en los días sin quiebre (una cota inferior), el **Cachito** deja de vender unas **278 unidades** ($61,16) y el **Enrollado**, 102 ($22,44).
 - **Por día de la semana (consulta 1.2):** el jueves tiene la peor merma (18,1 %) y el lunes la menor (9,7 %). La consulta entrega una **hornada sugerida por pan y por día**: percentil 75 de lo vendido si el pan no se agota seguido, y +10 % si se agota más de la mitad de los días. Ejemplos: Dulce, de 15 a 9 unidades los jueves y de 20 a 14 los sábados; Cachito, de 24 a 26 los sábados.
 
@@ -352,7 +463,9 @@ ORDER BY pct_merma;
 
 ---
 
-## 8. Dashboard en Power BI
+## 10. Dashboard en Power BI
+
+El modelo semántico mantiene la estructura dimensional recomendada para Power BI (Microsoft, s. f.-b) y define sus indicadores en DAX (Microsoft, s. f.-a).
 
 El dashboard (`powerbi/el_legado.pbip`) se conecta a PostgreSQL en modo *Import*. Lee el esquema `dw` y `stg.rechazos`, y replica la constelación con relaciones de una sola dirección. Las medidas DAX están agrupadas en la tabla `_Medidas` (27 medidas, organizadas en carpetas).
 
@@ -385,18 +498,26 @@ El informe tiene seis páginas, con navegación por botones y un filtro de perí
 ### Objetivo 1 — Hornada vs. demanda
 ![Hornada vs demanda](docs/img/02_hornada.png)
 
+*Figura 3. Hornada frente a demanda: merma y agotamiento por pan.*
+
 ### Objetivo 2 — Temporada de Difuntos
 ![Temporada de Difuntos](docs/img/03_difuntos.png)
+
+*Figura 4. Temporada de Difuntos: curva de guaguas, horno y sabores.*
 
 ### Objetivo 3 — Turno de la tarde
 ![Turno de la tarde](docs/img/04_turno_tarde.png)
 
+*Figura 5. Comparación entre las jornadas de mañana y tarde.*
+
 ### Calidad de datos
 ![Calidad de datos](docs/img/06_calidad.png)
 
+*Figura 6. Calidad de datos: filas rechazadas por motivo.*
+
 ---
 
-## 9. Análisis OLAP
+## 11. Análisis OLAP
 
 El modelo se explora como un cubo con dos jerarquías:
 
@@ -404,6 +525,8 @@ El modelo se explora como un cubo con dos jerarquías:
 - **Catálogo:** Categoría → Producto (`dim_producto`)
 
 ![Cubo OLAP](docs/img/05_cubo_olap.png)
+
+*Figura 7. Cubo OLAP: matriz jerárquica y árbol de descomposición.*
 
 | Operación | Cómo se hace en el dashboard | Ejemplo |
 |---|---|---|
@@ -442,13 +565,13 @@ GROUP BY CUBE (j.jornada, f.forma_pago);
 
 ---
 
-## 10. Insights y recomendaciones
+## 12. Insights y recomendaciones
 
 ### Insights
 
 1. **El pan mueve volumen, pero no es lo que más factura.** Representa el 70 % de las unidades vendidas y solo el 22,7 % del ingreso. Los desayunos (29,1 %) y la temporada (27,1 %) facturan más.
 2. **La hornada está desbalanceada en las dos direcciones.** Cinco panes sobran sistemáticamente (merma de 24 a 40 %), mientras otros siete se agotan en más de la mitad de los días con merma baja. La misma capacidad de horno está mal repartida.
-3. **La merma cuesta casi una quinta parte de lo que factura el pan:** $455,82 en dos meses, el 18,5 % de la venta de la categoría.
+3. **La merma cuesta casi una quinta parte de lo que factura el pan:** $455,82 en dos meses (valorados a precio de venta), el 18,5 % de la venta de los panes que se hornean.
 4. **Lo que se agota también cuesta.** El Cachito se agota 3 de cada 4 días y deja de vender unas 278 unidades.
 5. **Difuntos es la temporada más importante del período.** Del 20 de octubre al 8 de noviembre el ingreso diario sube un 69 % y los productos de temporada aportan el 46 % de lo facturado. Solo el 2 de noviembre se venden 445 guaguas.
 6. **En plena temporada el horno no alcanza.** Del 1 al 3 de noviembre la hornada de pan regular cae casi a la mitad y 12 panes se agotan cada día.
@@ -469,15 +592,48 @@ GROUP BY CUBE (j.jornada, f.forma_pago);
 
 ---
 
-## 11. Estructura del repositorio y cómo reproducirlo
+## 13. Conclusiones
+
+1. **Hornada (objetivo específico 1).** El problema no es solo hornear de más o de menos, sino repartir mal la producción: cinco panes tienen entre 24 % y 40 % de merma, mientras siete se agotan en más de la mitad de los días. La merma suma $455,82 en dos meses, así que conviene ajustar la hornada por producto y por día de la semana.
+2. **Temporada (objetivo específico 2).** Difuntos es el momento de mayor demanda del período: entre el 20 de octubre y el 8 de noviembre el ingreso diario sube un 69 %. Con las guaguas ocupando el horno del 1 al 3 de noviembre, 12 de los 14 panes se agotan cada día, por lo que la capacidad de horneado debe planificarse con anticipación.
+3. **Turno de la tarde (objetivo específico 3).** La tarde aporta el 28,5 % del ingreso con un ticket medio igual al de la mañana. Los datos de ingreso apoyan mantenerla y mejorar su surtido; la decisión sobre su rentabilidad requiere además los costos del turno, que las fuentes no registran.
+4. **Datos (objetivo específico 4).** El ETL concilia todas las filas de origen: 6.956 ventas y 1.014 registros de producción cargados, 469 rechazos auditables y 43 duplicados descartados. La validación del Job detiene la ejecución si los conteos no coinciden.
+5. **Modelo y visualización (objetivo específico 5).** El esquema en constelación permitió comparar lo horneado con lo vendido a nivel producto-día, algo que una estrella con un solo hecho no ofrece, y explorarlo con SQL, operaciones OLAP y Power BI.
+
+### Limitaciones
+
+- El período cubre 60 días y una sola temporada de Difuntos; no permite medir estacionalidad entre años.
+- Cuando un pan se agota, la demanda real no se registra. La venta perdida es una estimación (cota inferior).
+- No hay datos de costos. La merma se valora a precio de venta, no a costo de producción.
+- La validación del Job usa conteos fijos para este conjunto de datos; con datos nuevos hay que actualizarlos.
+
+### Trabajo futuro
+
+Registrar costos de producción y de operación por turno, anotar la hora de agotamiento de cada pan y repetir el análisis con más meses de datos digitalizados.
+
+---
+
+## 14. Bibliografía
+
+- Casters, M., Bouman, R., & van Dongen, J. (2010). *Pentaho Kettle solutions: Building open source ETL solutions with Pentaho Data Integration*. Wiley.
+- Hitachi Vantara. (s. f.). *Pentaho Data Integration documentation*. https://docs.pentaho.com/
+- Inmon, W. H. (2005). *Building the data warehouse* (4.ª ed.). Wiley.
+- Kimball, R., & Caserta, J. (2004). *The data warehouse ETL toolkit*. Wiley.
+- Kimball, R., & Ross, M. (2013). *The data warehouse toolkit: The definitive guide to dimensional modeling* (3.ª ed.). Wiley.
+- Microsoft. (s. f.-a). *Data Analysis Expressions (DAX) reference*. Microsoft Learn. https://learn.microsoft.com/en-us/dax/
+- Microsoft. (s. f.-b). *Understand star schema and the importance for Power BI*. Microsoft Learn. https://learn.microsoft.com/en-us/power-bi/guidance/star-schema
+- The PostgreSQL Global Development Group. (s. f.). *PostgreSQL 16 documentation*. https://www.postgresql.org/docs/16/
+
+---
+
+## Anexo. Estructura del repositorio y reproducción
 
 ```
-proyecto_bi/
-├── README.md
-├── datos/
-│   ├── ventas_el_legado.csv
-│   ├── produccion_el_legado.csv
-│   └── catalogo_productos.csv
+Proyecto-I-BIM-El_Legado/
+├── informe_proyecto.md
+├── ventas_el_legado.csv
+├── produccion_el_legado.csv
+├── catalogo_productos.csv
 ├── sql/
 │   ├── 01_modelo_dimensional.sql
 │   ├── 02_carga_staging_a_dw.sql

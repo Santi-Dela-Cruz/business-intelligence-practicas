@@ -431,20 +431,20 @@
     <created_date>2026/11/25 23:55:51.280</created_date>
     <modified_user>-</modified_user>
     <modified_date>2026/11/25 23:55:51.280</modified_date>
-    <key_for_session_key/>
+    <key_for_session_key>H4sIAAAAAAAA/wMAAAAAAAAAAAA=</key_for_session_key>
     <is_key_private>N</is_key_private>
   </info>
   <notepads>
   </notepads>
   <connection>
-    <name>el_legado</name>
+    <name>el_legado_2</name>
     <server>localhost</server>
     <type>POSTGRESQL</type>
     <access>Native</access>
     <database>el_legado</database>
     <port>5432</port>
     <username>postgres</username>
-    <password>Encrypted 2be98afc86aa7f2e4cb38aa7dd79cff8b</password>
+    <password>Encrypted 2be98afc86aa7f2e4bb16bd64d980aac9</password>
     <servername/>
     <data_tablespace/>
     <index_tablespace/>
@@ -505,6 +505,198 @@
     </hop>
   </order>
   <step>
+    <name>csv_catalogo</name>
+    <type>CsvInput</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <filename>D:\EPN\Universidad_2026_b\Business_Intellingence\Laboratorios\Repositorio\business-intelligence-practicas\Proyecto-I-BIM-El_Legado\catalogo_productos.csv</filename>
+    <filename_field/>
+    <rownum_field/>
+    <include_filename>N</include_filename>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <header>Y</header>
+    <buffer_size>50000</buffer_size>
+    <lazy_conversion>N</lazy_conversion>
+    <add_filename_result>N</add_filename_result>
+    <parallel>N</parallel>
+    <newline_possible>N</newline_possible>
+    <format>mixed</format>
+    <encoding>UTF-8</encoding>
+    <fields>
+      <field>
+        <name>producto_canonico</name>
+        <type>String</type>
+        <format/>
+        <currency>EUR</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>19</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>categoria</name>
+        <type>String</type>
+        <format/>
+        <currency>EUR</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>10</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>precio_unitario</name>
+        <type>BigNumber</type>
+        <format>#.####</format>
+        <currency>EUR</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>6</length>
+        <precision>4</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>entra_en_produccion</name>
+        <type>String</type>
+        <format/>
+        <currency>EUR</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>2</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>variantes_en_cuaderno</name>
+        <type>String</type>
+        <format/>
+        <currency>EUR</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>73</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>144</xloc>
+      <yloc>432</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>csv_produccion</name>
+    <type>CsvInput</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <filename>D:\EPN\Universidad_2026_b\Business_Intellingence\Laboratorios\Repositorio\business-intelligence-practicas\Proyecto-I-BIM-El_Legado\produccion_el_legado.csv</filename>
+    <filename_field/>
+    <rownum_field/>
+    <include_filename>N</include_filename>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <header>Y</header>
+    <buffer_size>50000</buffer_size>
+    <lazy_conversion>N</lazy_conversion>
+    <add_filename_result>N</add_filename_result>
+    <parallel>N</parallel>
+    <newline_possible>N</newline_possible>
+    <format>mixed</format>
+    <encoding/>
+    <fields>
+      <field>
+        <name>id_produccion</name>
+        <type>String</type>
+        <format/>
+        <currency>USD</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>7</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>fecha</name>
+        <type>String</type>
+        <format/>
+        <currency>USD</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>16</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>producto</name>
+        <type>String</type>
+        <format/>
+        <currency>USD</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>22</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>sabor</name>
+        <type>String</type>
+        <format/>
+        <currency>USD</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>9</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>cantidad</name>
+        <type>String</type>
+        <format/>
+        <currency>USD</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>15</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>144</xloc>
+      <yloc>320</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
     <name>csv_ventas</name>
     <type>CsvInput</type>
     <description/>
@@ -515,7 +707,7 @@
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <filename>D:\proyecto_bi\ventas_el_legado.csv</filename>
+    <filename>D:\EPN\Universidad_2026_b\Business_Intellingence\Laboratorios\Repositorio\business-intelligence-practicas\Proyecto-I-BIM-El_Legado\ventas_el_legado.csv</filename>
     <filename_field/>
     <rownum_field/>
     <include_filename>N</include_filename>
@@ -534,7 +726,7 @@
         <name>id_venta</name>
         <type>String</type>
         <format/>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>7</length>
@@ -543,9 +735,9 @@
       </field>
       <field>
         <name>linea</name>
-        <type>String</type>
+        <type>Integer</type>
         <format>#</format>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>15</length>
@@ -556,7 +748,7 @@
         <name>fecha</name>
         <type>String</type>
         <format/>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>18</length>
@@ -567,7 +759,7 @@
         <name>bloque</name>
         <type>String</type>
         <format/>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>6</length>
@@ -576,9 +768,9 @@
       </field>
       <field>
         <name>cantidad</name>
-        <type>String</type>
+        <type>Integer</type>
         <format>#</format>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>15</length>
@@ -589,7 +781,7 @@
         <name>producto</name>
         <type>String</type>
         <format/>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>20</length>
@@ -600,7 +792,7 @@
         <name>observacion</name>
         <type>String</type>
         <format/>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>17</length>
@@ -611,7 +803,7 @@
         <name>promocion</name>
         <type>String</type>
         <format/>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>9</length>
@@ -620,9 +812,9 @@
       </field>
       <field>
         <name>valor</name>
-        <type>String</type>
+        <type>BigNumber</type>
         <format>#,###.##</format>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>5</length>
@@ -633,7 +825,7 @@
         <name>forma_pago</name>
         <type>String</type>
         <format/>
-        <currency>$</currency>
+        <currency>EUR</currency>
         <decimal>.</decimal>
         <group>,</group>
         <length>13</length>
@@ -656,6 +848,134 @@
     </GUI>
   </step>
   <step>
+    <name>stg.catalogo</name>
+    <type>TableOutput</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <connection>el_legado_2</connection>
+    <schema>stg</schema>
+    <table>catalogo</table>
+    <commit>1000</commit>
+    <truncate>Y</truncate>
+    <ignore_errors>N</ignore_errors>
+    <use_batch>Y</use_batch>
+    <specify_fields>Y</specify_fields>
+    <partitioning_enabled>N</partitioning_enabled>
+    <partitioning_field/>
+    <partitioning_daily>N</partitioning_daily>
+    <partitioning_monthly>Y</partitioning_monthly>
+    <tablename_in_field>N</tablename_in_field>
+    <tablename_field/>
+    <tablename_in_table>Y</tablename_in_table>
+    <return_keys>N</return_keys>
+    <return_field/>
+    <fields>
+      <field>
+        <column_name>producto_canonico</column_name>
+        <stream_name>producto_canonico</stream_name>
+      </field>
+      <field>
+        <column_name>categoria</column_name>
+        <stream_name>categoria</stream_name>
+      </field>
+      <field>
+        <column_name>precio_unitario</column_name>
+        <stream_name>precio_unitario</stream_name>
+      </field>
+      <field>
+        <column_name>entra_en_produccion</column_name>
+        <stream_name>entra_en_produccion</stream_name>
+      </field>
+      <field>
+        <column_name>variantes_en_cuaderno</column_name>
+        <stream_name>variantes_en_cuaderno</stream_name>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>448</xloc>
+      <yloc>432</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>stg.produccion</name>
+    <type>TableOutput</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <connection>el_legado_2</connection>
+    <schema>stg</schema>
+    <table>produccion</table>
+    <commit>1000</commit>
+    <truncate>Y</truncate>
+    <ignore_errors>N</ignore_errors>
+    <use_batch>Y</use_batch>
+    <specify_fields>Y</specify_fields>
+    <partitioning_enabled>N</partitioning_enabled>
+    <partitioning_field/>
+    <partitioning_daily>N</partitioning_daily>
+    <partitioning_monthly>Y</partitioning_monthly>
+    <tablename_in_field>N</tablename_in_field>
+    <tablename_field/>
+    <tablename_in_table>Y</tablename_in_table>
+    <return_keys>N</return_keys>
+    <return_field/>
+    <fields>
+      <field>
+        <column_name>id_produccion</column_name>
+        <stream_name>id_produccion</stream_name>
+      </field>
+      <field>
+        <column_name>fecha</column_name>
+        <stream_name>fecha</stream_name>
+      </field>
+      <field>
+        <column_name>producto</column_name>
+        <stream_name>producto</stream_name>
+      </field>
+      <field>
+        <column_name>sabor</column_name>
+        <stream_name>sabor</stream_name>
+      </field>
+      <field>
+        <column_name>cantidad</column_name>
+        <stream_name>cantidad</stream_name>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>448</xloc>
+      <yloc>320</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
     <name>stg_ventas</name>
     <type>TableOutput</type>
     <description/>
@@ -666,11 +986,11 @@
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>el_legado</connection>
+    <connection>el_legado_2</connection>
     <schema>stg</schema>
     <table>ventas</table>
     <commit>1000</commit>
-    <truncate>N</truncate>
+    <truncate>Y</truncate>
     <ignore_errors>N</ignore_errors>
     <use_batch>Y</use_batch>
     <specify_fields>Y</specify_fields>
@@ -736,326 +1056,6 @@
     <GUI>
       <xloc>448</xloc>
       <yloc>208</yloc>
-      <draw>Y</draw>
-    </GUI>
-  </step>
-  <step>
-    <name>csv_produccion</name>
-    <type>CsvInput</type>
-    <description/>
-    <distribute>Y</distribute>
-    <custom_distribution/>
-    <copies>1</copies>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <filename>D:\proyecto_bi\produccion_el_legado.csv</filename>
-    <filename_field/>
-    <rownum_field/>
-    <include_filename>N</include_filename>
-    <separator>;</separator>
-    <enclosure>"</enclosure>
-    <header>Y</header>
-    <buffer_size>50000</buffer_size>
-    <lazy_conversion>N</lazy_conversion>
-    <add_filename_result>N</add_filename_result>
-    <parallel>N</parallel>
-    <newline_possible>N</newline_possible>
-    <format>mixed</format>
-    <encoding>UTF-8</encoding>
-    <fields>
-      <field>
-        <name>id_produccion</name>
-        <type>String</type>
-        <format/>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>7</length>
-        <precision>-1</precision>
-        <trim_type>none</trim_type>
-      </field>
-      <field>
-        <name>fecha</name>
-        <type>String</type>
-        <format/>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>16</length>
-        <precision>-1</precision>
-        <trim_type>none</trim_type>
-      </field>
-      <field>
-        <name>producto</name>
-        <type>String</type>
-        <format/>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>22</length>
-        <precision>-1</precision>
-        <trim_type>none</trim_type>
-      </field>
-      <field>
-        <name>sabor</name>
-        <type>String</type>
-        <format/>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>9</length>
-        <precision>-1</precision>
-        <trim_type>none</trim_type>
-      </field>
-      <field>
-        <name>cantidad</name>
-        <type>String</type>
-        <format>#</format>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>15</length>
-        <precision>0</precision>
-        <trim_type>none</trim_type>
-      </field>
-    </fields>
-    <attributes/>
-    <cluster_schema/>
-    <remotesteps>
-      <input>
-      </input>
-      <output>
-      </output>
-    </remotesteps>
-    <GUI>
-      <xloc>144</xloc>
-      <yloc>320</yloc>
-      <draw>Y</draw>
-    </GUI>
-  </step>
-  <step>
-    <name>csv_catalogo</name>
-    <type>CsvInput</type>
-    <description/>
-    <distribute>Y</distribute>
-    <custom_distribution/>
-    <copies>1</copies>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <filename>D:\proyecto_bi\catalogo_productos.csv</filename>
-    <filename_field/>
-    <rownum_field/>
-    <include_filename>N</include_filename>
-    <separator>;</separator>
-    <enclosure>"</enclosure>
-    <header>Y</header>
-    <buffer_size>50000</buffer_size>
-    <lazy_conversion>N</lazy_conversion>
-    <add_filename_result>N</add_filename_result>
-    <parallel>N</parallel>
-    <newline_possible>N</newline_possible>
-    <format>mixed</format>
-    <encoding>UTF-8</encoding>
-    <fields>
-      <field>
-        <name>producto_canonico</name>
-        <type>String</type>
-        <format/>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>19</length>
-        <precision>-1</precision>
-        <trim_type>none</trim_type>
-      </field>
-      <field>
-        <name>categoria</name>
-        <type>String</type>
-        <format/>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>10</length>
-        <precision>-1</precision>
-        <trim_type>none</trim_type>
-      </field>
-      <field>
-        <name>precio_unitario</name>
-        <type>String</type>
-        <format>#.####</format>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>6</length>
-        <precision>4</precision>
-        <trim_type>none</trim_type>
-      </field>
-      <field>
-        <name>entra_en_produccion</name>
-        <type>String</type>
-        <format/>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>2</length>
-        <precision>-1</precision>
-        <trim_type>none</trim_type>
-      </field>
-      <field>
-        <name>variantes_en_cuaderno</name>
-        <type>String</type>
-        <format/>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-        <length>73</length>
-        <precision>-1</precision>
-        <trim_type>none</trim_type>
-      </field>
-    </fields>
-    <attributes/>
-    <cluster_schema/>
-    <remotesteps>
-      <input>
-      </input>
-      <output>
-      </output>
-    </remotesteps>
-    <GUI>
-      <xloc>144</xloc>
-      <yloc>432</yloc>
-      <draw>Y</draw>
-    </GUI>
-  </step>
-  <step>
-    <name>stg.produccion</name>
-    <type>TableOutput</type>
-    <description/>
-    <distribute>Y</distribute>
-    <custom_distribution/>
-    <copies>1</copies>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <connection>el_legado</connection>
-    <schema>stg</schema>
-    <table>produccion</table>
-    <commit>1000</commit>
-    <truncate>N</truncate>
-    <ignore_errors>N</ignore_errors>
-    <use_batch>Y</use_batch>
-    <specify_fields>Y</specify_fields>
-    <partitioning_enabled>N</partitioning_enabled>
-    <partitioning_field/>
-    <partitioning_daily>N</partitioning_daily>
-    <partitioning_monthly>Y</partitioning_monthly>
-    <tablename_in_field>N</tablename_in_field>
-    <tablename_field/>
-    <tablename_in_table>Y</tablename_in_table>
-    <return_keys>N</return_keys>
-    <return_field/>
-    <fields>
-      <field>
-        <column_name>id_produccion</column_name>
-        <stream_name>id_produccion</stream_name>
-      </field>
-      <field>
-        <column_name>fecha</column_name>
-        <stream_name>fecha</stream_name>
-      </field>
-      <field>
-        <column_name>producto</column_name>
-        <stream_name>producto</stream_name>
-      </field>
-      <field>
-        <column_name>sabor</column_name>
-        <stream_name>sabor</stream_name>
-      </field>
-      <field>
-        <column_name>cantidad</column_name>
-        <stream_name>cantidad</stream_name>
-      </field>
-    </fields>
-    <attributes/>
-    <cluster_schema/>
-    <remotesteps>
-      <input>
-      </input>
-      <output>
-      </output>
-    </remotesteps>
-    <GUI>
-      <xloc>448</xloc>
-      <yloc>320</yloc>
-      <draw>Y</draw>
-    </GUI>
-  </step>
-  <step>
-    <name>stg.catalogo</name>
-    <type>TableOutput</type>
-    <description/>
-    <distribute>Y</distribute>
-    <custom_distribution/>
-    <copies>1</copies>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <connection>el_legado</connection>
-    <schema>stg</schema>
-    <table>catalogo</table>
-    <commit>1000</commit>
-    <truncate>N</truncate>
-    <ignore_errors>N</ignore_errors>
-    <use_batch>Y</use_batch>
-    <specify_fields>Y</specify_fields>
-    <partitioning_enabled>N</partitioning_enabled>
-    <partitioning_field/>
-    <partitioning_daily>N</partitioning_daily>
-    <partitioning_monthly>Y</partitioning_monthly>
-    <tablename_in_field>N</tablename_in_field>
-    <tablename_field/>
-    <tablename_in_table>Y</tablename_in_table>
-    <return_keys>N</return_keys>
-    <return_field/>
-    <fields>
-      <field>
-        <column_name>producto_canonico</column_name>
-        <stream_name>producto_canonico</stream_name>
-      </field>
-      <field>
-        <column_name>categoria</column_name>
-        <stream_name>categoria</stream_name>
-      </field>
-      <field>
-        <column_name>precio_unitario</column_name>
-        <stream_name>precio_unitario</stream_name>
-      </field>
-      <field>
-        <column_name>entra_en_produccion</column_name>
-        <stream_name>entra_en_produccion</stream_name>
-      </field>
-      <field>
-        <column_name>variantes_en_cuaderno</column_name>
-        <stream_name>variantes_en_cuaderno</stream_name>
-      </field>
-    </fields>
-    <attributes/>
-    <cluster_schema/>
-    <remotesteps>
-      <input>
-      </input>
-      <output>
-      </output>
-    </remotesteps>
-    <GUI>
-      <xloc>448</xloc>
-      <yloc>432</yloc>
       <draw>Y</draw>
     </GUI>
   </step>
