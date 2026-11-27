@@ -1,10 +1,12 @@
 table dim_tiempo
+	lineageTag: be17585f-0af3-4926-a311-6f5f7965aff2
 	dataCategory: Time
 
 	column id_tiempo
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 8edd1c40-831f-4b3a-8351-ecd0ef5e4001
 		summarizeBy: none
 		sourceColumn: id_tiempo
 
@@ -12,6 +14,7 @@ table dim_tiempo
 		dataType: dateTime
 		isKey
 		formatString: dd/mm/yyyy
+		lineageTag: fa29403f-86f0-4a06-8d57-6af488d5268b
 		summarizeBy: none
 		sourceColumn: fecha
 
@@ -20,6 +23,7 @@ table dim_tiempo
 	column anio
 		dataType: int64
 		formatString: 0
+		lineageTag: d9eb0ebf-47bb-4e51-b6a5-e20d1a41b345
 		summarizeBy: none
 		sourceColumn: anio
 
@@ -27,11 +31,13 @@ table dim_tiempo
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 7355fb6f-5309-4bfd-b564-8f13274ed328
 		summarizeBy: none
 		sourceColumn: mes
 
 	column nombre_mes
 		dataType: string
+		lineageTag: c4a1d781-bd3a-4003-9262-06e0f2db7aa0
 		summarizeBy: none
 		sourceColumn: nombre_mes
 		sortByColumn: mes
@@ -39,12 +45,14 @@ table dim_tiempo
 	column dia
 		dataType: int64
 		formatString: 0
+		lineageTag: fa01109f-434a-4556-88f7-7b9ff5a35ff3
 		summarizeBy: none
 		sourceColumn: dia
 
 	column num_semana
 		dataType: int64
 		formatString: 0
+		lineageTag: 7873e263-3b66-41b2-bdaa-732db61c1dea
 		summarizeBy: none
 		sourceColumn: num_semana
 
@@ -52,56 +60,68 @@ table dim_tiempo
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 4872d470-0e04-48a0-b42e-69a66e45c084
 		summarizeBy: none
 		sourceColumn: num_dia_semana
 
 	column nombre_dia
 		dataType: string
+		lineageTag: 9b373b03-cbb3-4179-b1d5-7763e654882d
 		summarizeBy: none
 		sourceColumn: nombre_dia
 		sortByColumn: num_dia_semana
 
 	column es_fin_semana
 		dataType: boolean
+		lineageTag: 49d14776-3d6b-4352-b646-ca12379019ba
 		summarizeBy: none
 		sourceColumn: es_fin_semana
 
 	column es_feriado
 		dataType: boolean
+		lineageTag: 9653c970-4e2b-46de-b6a7-b81584f8a5fc
 		summarizeBy: none
 		sourceColumn: es_feriado
 
 	column nombre_feriado
 		dataType: string
+		lineageTag: 9f170499-8023-4444-8184-36da4d9abf6e
 		summarizeBy: none
 		sourceColumn: nombre_feriado
 
 	column es_temporada_difuntos
 		dataType: boolean
+		lineageTag: 994510e9-58bd-4bec-a00d-a1b876a8fafc
 		summarizeBy: none
 		sourceColumn: es_temporada_difuntos
 
 	column abre_panaderia
 		dataType: boolean
+		lineageTag: 32abd9d4-5d17-434f-8752-140988bfd984
 		summarizeBy: none
 		sourceColumn: abre_panaderia
 
 	hierarchy Calendario
+		lineageTag: 496eb13c-8afb-466e-9161-9a164cef56ce
 
 		level Mes
+			lineageTag: 9db0fdf1-0cf4-4c7c-84cd-2c2bdfae09a4
 			column: nombre_mes
 
 		level Semana
+			lineageTag: cad1cf8f-8c89-4b9a-b519-0528d56a637b
 			column: num_semana
 
 		level Fecha
+			lineageTag: 77cfa6cf-2407-48f7-8891-c5bb1c99db0a
 			column: fecha
 
 	partition dim_tiempo = m
 		mode: import
 		source =
-			let
-			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
-			    Nav = Source{[Schema = "dw", Item = "dim_tiempo"]}[Data]
-			in
-			    Nav
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+				    Nav = Source{[Schema = "dw", Item = "dim_tiempo"]}[Data]
+				in
+				    Nav
+

@@ -1,9 +1,11 @@
 table hecho_produccion
+	lineageTag: 1c032a3c-3074-4aaf-83b4-240e2c182506
 
 	column id_hecho_produccion
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: c15e7879-6b28-4f2c-a84b-8e47160ba60c
 		summarizeBy: none
 		sourceColumn: id_hecho_produccion
 
@@ -11,6 +13,7 @@ table hecho_produccion
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 8128649d-3505-4805-ac11-93abf478fc93
 		summarizeBy: none
 		sourceColumn: id_tiempo
 
@@ -18,6 +21,7 @@ table hecho_produccion
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 0bbdf6bb-ba5f-49ea-8ea4-9321c4564485
 		summarizeBy: none
 		sourceColumn: id_producto
 
@@ -25,25 +29,29 @@ table hecho_produccion
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 99ce7730-cb1a-467b-bd3d-eeb0e63e6513
 		summarizeBy: none
 		sourceColumn: id_sabor
 
 	column id_produccion
 		dataType: string
+		lineageTag: 98932be8-1c9a-4bb5-ad02-9bc82323ac67
 		summarizeBy: none
 		sourceColumn: id_produccion
 
 	column cantidad_producida
 		dataType: int64
 		formatString: 0
+		lineageTag: 42851870-d973-41c3-bfcc-4e0641e88798
 		summarizeBy: none
 		sourceColumn: cantidad_producida
 
 	partition hecho_produccion = m
 		mode: import
 		source =
-			let
-			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
-			    Nav = Source{[Schema = "dw", Item = "hecho_produccion"]}[Data]
-			in
-			    Nav
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+				    Nav = Source{[Schema = "dw", Item = "hecho_produccion"]}[Data]
+				in
+				    Nav
+

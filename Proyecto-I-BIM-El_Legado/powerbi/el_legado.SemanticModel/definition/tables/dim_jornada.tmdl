@@ -1,14 +1,17 @@
 table dim_jornada
+	lineageTag: dcb5934e-323c-4492-ab5c-f13264d8b69a
 
 	column id_jornada
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 23a3d9a2-27a0-4bee-883f-d4e82f8678da
 		summarizeBy: none
 		sourceColumn: id_jornada
 
 	column jornada
 		dataType: string
+		lineageTag: 774277a1-b62b-4eed-b7d6-80493184a142
 		summarizeBy: none
 		sourceColumn: jornada
 		sortByColumn: orden
@@ -17,14 +20,16 @@ table dim_jornada
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: d1ef032a-bd7b-4b51-8c68-59b05fc8b62d
 		summarizeBy: none
 		sourceColumn: orden
 
 	partition dim_jornada = m
 		mode: import
 		source =
-			let
-			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
-			    Nav = Source{[Schema = "dw", Item = "dim_jornada"]}[Data]
-			in
-			    Nav
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+				    Nav = Source{[Schema = "dw", Item = "dim_jornada"]}[Data]
+				in
+				    Nav
+

@@ -1,32 +1,40 @@
 table _Medidas
+	lineageTag: 56ee3cd4-69af-40b7-a82e-e2c41394c2bb
 
 	measure Ingreso = SUM ( hecho_ventas[valor] )
 		formatString: $ #,##0.00
 		displayFolder: Base
+		lineageTag: 619ff291-5161-433f-a3f2-315d2bb4adb0
 
 	measure 'Unidades vendidas' = SUM ( hecho_ventas[cantidad] )
 		formatString: #,##0
 		displayFolder: Base
+		lineageTag: 1231528b-dcfd-481b-bc12-1aa0b67bd218
 
 	measure Tickets = DISTINCTCOUNT ( hecho_ventas[id_venta] )
 		formatString: #,##0
 		displayFolder: Base
+		lineageTag: 9c76df15-34eb-48f9-8226-7d5cf985abcb
 
 	measure 'Ticket medio' = DIVIDE ( [Ingreso], [Tickets] )
 		formatString: $ #,##0.00
 		displayFolder: Base
+		lineageTag: e54db76f-dc17-413b-8def-23eaf2750653
 
 	measure Descuento = SUM ( hecho_ventas[descuento] )
 		formatString: $ #,##0.00
 		displayFolder: Base
+		lineageTag: 3db14837-51c5-4bac-af4c-7029aa435339
 
 	measure 'Dias con venta' = DISTINCTCOUNT ( hecho_ventas[id_tiempo] )
 		formatString: #,##0
 		displayFolder: Base
+		lineageTag: b17e0741-4c8a-422d-9e6a-ded599a73e4b
 
 	measure 'Ingreso por dia' = DIVIDE ( [Ingreso], [Dias con venta] )
 		formatString: $ #,##0.00
 		displayFolder: Base
+		lineageTag: 0ee26730-0515-4598-ab98-7fc424420d06
 
 	measure 'Unidades horneadas' =
 			VAR FiltroNoAplicable =
@@ -38,26 +46,32 @@ table _Medidas
 			    IF ( FiltroNoAplicable, BLANK (), SUM ( hecho_produccion[cantidad_producida] ) )
 		formatString: #,##0
 		displayFolder: Produccion
+		lineageTag: 7ed76e1d-12ff-41bf-ba06-b14d5dd62d38
 
 	measure 'Horneado comparable' = CALCULATE ( [Unidades horneadas], KEEPFILTERS ( dim_producto[entra_en_produccion] = TRUE ) )
 		formatString: #,##0
 		displayFolder: Objetivo 1
+		lineageTag: 59af2411-731d-452a-b408-b0ece61223f4
 
 	measure 'Vendido comparable' = CALCULATE ( [Unidades vendidas], KEEPFILTERS ( dim_producto[entra_en_produccion] = TRUE ) )
 		formatString: #,##0
 		displayFolder: Objetivo 1
+		lineageTag: 60a0c89f-ceb8-4fd8-98b5-4f976298e27a
 
 	measure 'Merma unidades' = [Horneado comparable] - [Vendido comparable]
 		formatString: #,##0
 		displayFolder: Objetivo 1
+		lineageTag: 29275d10-0041-4638-8860-55b35a38cff7
 
 	measure '% Merma' = DIVIDE ( [Merma unidades], [Horneado comparable] )
 		formatString: 0.0%
 		displayFolder: Objetivo 1
+		lineageTag: 20bdb6b5-7d28-4c33-86e2-edce0e7241d9
 
 	measure '% Sell-through' = DIVIDE ( [Vendido comparable], [Horneado comparable] )
 		formatString: 0.0%
 		displayFolder: Objetivo 1
+		lineageTag: 6a7231b7-e9ae-4551-9fdf-c9b58ee99ca4
 
 	measure 'Merma USD' =
 			SUMX (
@@ -66,14 +80,17 @@ table _Medidas
 			)
 		formatString: $ #,##0.00
 		displayFolder: Objetivo 1
+		lineageTag: 0b2916f5-4c91-4f6a-8f9e-dae532de80fc
 
 	measure 'Merma USD pan' = CALCULATE ( [Merma USD], KEEPFILTERS ( dim_producto[categoria] = "Pan" ) )
 		formatString: $ #,##0.00
 		displayFolder: Objetivo 1
+		lineageTag: 1c5d5062-4ef6-49bb-a4c3-bf61b5a1f0a9
 
 	measure 'Dias con hornada' = COUNTROWS ( SUMMARIZE ( hecho_produccion, dim_tiempo[fecha], dim_producto[producto] ) )
 		formatString: #,##0
 		displayFolder: Objetivo 1
+		lineageTag: 6fb30dc8-1b83-4c28-b970-c3a09b61ccc2
 
 	measure 'Dias agotado' =
 			COUNTROWS (
@@ -85,38 +102,47 @@ table _Medidas
 			)
 		formatString: #,##0
 		displayFolder: Objetivo 1
+		lineageTag: ca0a8150-97f0-434e-81ad-64a2fe759f35
 
 	measure '% Dias agotado' = DIVIDE ( [Dias agotado], [Dias con hornada] )
 		formatString: 0.0%
 		displayFolder: Objetivo 1
+		lineageTag: eba25b21-f34f-45ba-b745-87cedfd0e109
 
 	measure 'Ingreso temporada' = CALCULATE ( [Ingreso], KEEPFILTERS ( dim_producto[categoria] = "Temporada" ) )
 		formatString: $ #,##0.00
 		displayFolder: Objetivo 2
+		lineageTag: 6de765d9-3bba-4d1c-8039-b5e49f2d8803
 
 	measure '% Ingreso temporada' = DIVIDE ( [Ingreso temporada], [Ingreso] )
 		formatString: 0.0%
 		displayFolder: Objetivo 2
+		lineageTag: 468d6ada-ca78-4952-a93f-0d94640cc1ab
 
 	measure 'Guaguas vendidas' = CALCULATE ( [Unidades vendidas], KEEPFILTERS ( dim_producto[producto] = "Guagua de pan" ) )
 		formatString: #,##0
 		displayFolder: Objetivo 2
+		lineageTag: ef72d6e4-3113-4717-94dc-6316e31ffa1d
 
 	measure 'Guaguas horneadas' = CALCULATE ( [Unidades horneadas], KEEPFILTERS ( dim_producto[producto] = "Guagua de pan" ) )
 		formatString: #,##0
 		displayFolder: Objetivo 2
+		lineageTag: 46a16f9e-8d67-4ce9-8873-c065a91ad537
 
 	measure 'Pan horneado' = CALCULATE ( [Horneado comparable], KEEPFILTERS ( dim_producto[categoria] = "Pan" ) )
 		formatString: #,##0
 		displayFolder: Objetivo 2
+		lineageTag: 48a16763-dfac-4800-bc3b-50b1f581c9e3
 
 	measure 'Panes agotados' = CALCULATE ( [Dias agotado], KEEPFILTERS ( dim_producto[categoria] = "Pan" ) )
 		formatString: #,##0
 		displayFolder: Objetivo 2
+		lineageTag: a88fe0e2-01fc-42d3-abd1-8e84b2e81f7b
 
 	measure '% del ingreso' = DIVIDE ( [Ingreso], CALCULATE ( [Ingreso], REMOVEFILTERS ( dim_jornada ) ) )
 		formatString: 0.0%
 		displayFolder: Objetivo 3
+		lineageTag: 23343db6-24d7-42d2-8540-bf717ed1c539
 
 	measure '% vendido en la mañana' =
 			DIVIDE (
@@ -125,21 +151,25 @@ table _Medidas
 			)
 		formatString: 0.0%
 		displayFolder: Objetivo 3
+		lineageTag: ead14d8f-2e3b-435b-8882-cee20c330470
 
 	measure 'Filas rechazadas' = COUNTROWS ( rechazos )
 		formatString: #,##0
 		displayFolder: Calidad
+		lineageTag: d7dc641e-3711-4071-8185-f7b7fbeb7b1f
 
 	column Column1
 		dataType: string
 		isHidden
+		lineageTag: 7a057358-9e70-40b8-af60-4d1747f99f51
 		summarizeBy: none
 		sourceColumn: Column1
 
 	partition _Medidas = m
 		mode: import
 		source =
-			let
-			    Source = #table(type table [Column1 = text], {})
-			in
-			    Source
+				let
+				    Source = #table(type table [Column1 = text], {})
+				in
+				    Source
+

@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "leyenda",
   "position": {
-    "x": 550,
-    "y": 606,
+    "x": 550.32418952618457,
+    "y": 649.97506234413959,
     "z": 13000,
-    "height": 104,
-    "width": 290,
+    "height": 60.149625935162092,
+    "width": 289.07730673316706,
     "tabOrder": 13000
   },
   "visual": {
@@ -19,23 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Cómo leer este informe",
-                    "textStyle": {
-                      "fontWeight": "bold",
-                      "fontSize": "11pt",
-                      "color": "#0E2A47"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Use los botones de arriba para recorrer los tres objetivos, el cubo OLAP y la calidad de datos. El período filtra todas las páginas.",
-                    "textStyle": {
-                      "fontSize": "9pt",
-                      "color": "#2F3B4A"
-                    }
+                    "value": ""
                   }
                 ]
               }
@@ -44,7 +28,6 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -137,6 +120,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

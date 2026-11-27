@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "arbol",
   "position": {
     "x": 230,
@@ -41,11 +41,12 @@
                       "Entity": "dim_producto"
                     }
                   },
-                  "Property": "categoria"
+                  "Property": "producto"
                 }
               },
-              "queryRef": "dim_producto.categoria",
-              "nativeQueryRef": "categoria"
+              "queryRef": "dim_producto.producto",
+              "nativeQueryRef": "producto",
+              "active": true
             },
             {
               "field": {
@@ -55,11 +56,12 @@
                       "Entity": "dim_producto"
                     }
                   },
-                  "Property": "producto"
+                  "Property": "categoria"
                 }
               },
-              "queryRef": "dim_producto.producto",
-              "nativeQueryRef": "producto"
+              "queryRef": "dim_producto.categoria",
+              "nativeQueryRef": "categoria",
+              "active": true
             },
             {
               "field": {
@@ -73,35 +75,8 @@
                 }
               },
               "queryRef": "dim_jornada.jornada",
-              "nativeQueryRef": "jornada"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_tiempo"
-                    }
-                  },
-                  "Property": "nombre_dia"
-                }
-              },
-              "queryRef": "dim_tiempo.nombre_dia",
-              "nativeQueryRef": "nombre_dia"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_forma_pago"
-                    }
-                  },
-                  "Property": "forma_pago"
-                }
-              },
-              "queryRef": "dim_forma_pago.forma_pago",
-              "nativeQueryRef": "forma_pago"
+              "nativeQueryRef": "jornada",
+              "active": true
             },
             {
               "field": {
@@ -115,13 +90,180 @@
                 }
               },
               "queryRef": "dim_promocion.tipo",
-              "nativeQueryRef": "tipo"
+              "nativeQueryRef": "tipo",
+              "active": false
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_tiempo"
+                    }
+                  },
+                  "Property": "nombre_dia"
+                }
+              },
+              "queryRef": "dim_tiempo.nombre_dia",
+              "nativeQueryRef": "nombre_dia",
+              "active": false
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_forma_pago"
+                    }
+                  },
+                  "Property": "forma_pago"
+                }
+              },
+              "queryRef": "dim_forma_pago.forma_pago",
+              "nativeQueryRef": "forma_pago",
+              "active": false
             }
           ]
         }
       }
     },
-    "drillFilterOtherVisuals": true,
+    "expansionStates": [
+      {
+        "roles": [
+          "ExplainBy"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "dim_producto.producto"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_producto"
+                    }
+                  },
+                  "Property": "producto"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dim_producto.categoria"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_producto"
+                    }
+                  },
+                  "Property": "categoria"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dim_jornada.jornada"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_jornada"
+                    }
+                  },
+                  "Property": "jornada"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dim_promocion.tipo"
+            ],
+            "isCollapsed": true
+          },
+          {
+            "queryRefs": [
+              "dim_tiempo.nombre_dia"
+            ],
+            "isCollapsed": true
+          },
+          {
+            "queryRefs": [
+              "dim_forma_pago.forma_pago"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_forma_pago"
+                    }
+                  },
+                  "Property": "forma_pago"
+                }
+              }
+            ]
+          }
+        ],
+        "root": {
+          "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Ajonjoli'"
+                  }
+                }
+              ],
+              "isToggled": true,
+              "children": [
+                {
+                  "identityValues": [
+                    {
+                      "Literal": {
+                        "Value": "'Pan'"
+                      }
+                    }
+                  ],
+                  "isToggled": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "objects": {
+      "tree": [
+        {
+          "properties": {
+            "effectiveBarsPerLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "3L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "title": [
         {
@@ -143,6 +285,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

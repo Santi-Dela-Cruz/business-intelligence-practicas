@@ -1,22 +1,26 @@
 table dim_sabor
+	lineageTag: 7a7af467-f2bb-4433-8c0f-4203efc47c2e
 
 	column id_sabor
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: b543ae3d-18ee-4dc8-b905-f8d9a0f6353c
 		summarizeBy: none
 		sourceColumn: id_sabor
 
 	column sabor
 		dataType: string
+		lineageTag: c34a3633-ca46-491e-b5c9-ee26978a3002
 		summarizeBy: none
 		sourceColumn: sabor
 
 	partition dim_sabor = m
 		mode: import
 		source =
-			let
-			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
-			    Nav = Source{[Schema = "dw", Item = "dim_sabor"]}[Data]
-			in
-			    Nav
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+				    Nav = Source{[Schema = "dw", Item = "dim_sabor"]}[Data]
+				in
+				    Nav
+

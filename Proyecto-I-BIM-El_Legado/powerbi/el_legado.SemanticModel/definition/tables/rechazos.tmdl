@@ -1,43 +1,51 @@
 table rechazos
+	lineageTag: 53c06c8c-d39b-4893-9eea-d90759119298
 
 	column id_rechazo
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 86d46ec1-681c-41de-9028-40a9d101f019
 		summarizeBy: none
 		sourceColumn: id_rechazo
 
 	column origen
 		dataType: string
+		lineageTag: d3f03353-75d4-43dd-b6be-2fb3eaa10176
 		summarizeBy: none
 		sourceColumn: origen
 
 	column motivo
 		dataType: string
+		lineageTag: c42bc71b-311c-4dcc-8878-a468ef2f444c
 		summarizeBy: none
 		sourceColumn: motivo
 
 	column id_registro
 		dataType: string
+		lineageTag: 41740aed-13e0-45d5-b334-305022db830e
 		summarizeBy: none
 		sourceColumn: id_registro
 
 	column fila
 		dataType: string
+		lineageTag: 98ccfd15-e264-4a25-b875-0caac7fbe246
 		summarizeBy: none
 		sourceColumn: fila
 
 	column cargado_en
 		dataType: dateTime
 		formatString: General Date
+		lineageTag: a7cf9138-6a8d-4eae-9544-2f9724478f5a
 		summarizeBy: none
 		sourceColumn: cargado_en
 
 	partition rechazos = m
 		mode: import
 		source =
-			let
-			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
-			    Nav = Source{[Schema = "stg", Item = "rechazos"]}[Data]
-			in
-			    Nav
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+				    Nav = Source{[Schema = "stg", Item = "rechazos"]}[Data]
+				in
+				    Nav
+

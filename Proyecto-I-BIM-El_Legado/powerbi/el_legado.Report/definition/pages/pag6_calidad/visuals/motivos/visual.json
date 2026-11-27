@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "motivos",
   "position": {
     "x": 20,
@@ -27,25 +27,8 @@
                 }
               },
               "queryRef": "rechazos.motivo",
-              "nativeQueryRef": "motivo"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Filas rechazadas"
-                }
-              },
-              "queryRef": "_Medidas.Filas rechazadas",
-              "nativeQueryRef": "Filas rechazadas"
+              "nativeQueryRef": "motivo",
+              "active": true
             }
           ]
         },
@@ -66,10 +49,27 @@
               "nativeQueryRef": "origen"
             }
           ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Filas rechazadas"
+                }
+              },
+              "queryRef": "_Medidas.Filas rechazadas",
+              "nativeQueryRef": "Filas rechazadas"
+            }
+          ]
         }
       }
     },
-    "drillFilterOtherVisuals": true,
     "objects": {
       "labels": [
         {
@@ -106,6 +106,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

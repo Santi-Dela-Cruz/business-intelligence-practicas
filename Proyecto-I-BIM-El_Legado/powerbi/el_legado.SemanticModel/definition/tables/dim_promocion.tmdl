@@ -1,32 +1,38 @@
 table dim_promocion
+	lineageTag: dd50f29a-a591-4864-9772-bcd0d80e819e
 
 	column id_promocion
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 2ca5dfab-29f9-4279-bd52-6d0fe9a0506f
 		summarizeBy: none
 		sourceColumn: id_promocion
 
 	column promocion
 		dataType: string
+		lineageTag: 9c43db36-6944-4505-97a8-c8111ef40fdf
 		summarizeBy: none
 		sourceColumn: promocion
 
 	column tipo
 		dataType: string
+		lineageTag: 9bbe2a8a-a1f5-4a4c-9026-a5dbfdd9fcb0
 		summarizeBy: none
 		sourceColumn: tipo
 
 	column descripcion
 		dataType: string
+		lineageTag: 3c80cec2-89da-4e90-9a98-38a42e7a9f4a
 		summarizeBy: none
 		sourceColumn: descripcion
 
 	partition dim_promocion = m
 		mode: import
 		source =
-			let
-			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
-			    Nav = Source{[Schema = "dw", Item = "dim_promocion"]}[Data]
-			in
-			    Nav
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+				    Nav = Source{[Schema = "dw", Item = "dim_promocion"]}[Data]
+				in
+				    Nav
+

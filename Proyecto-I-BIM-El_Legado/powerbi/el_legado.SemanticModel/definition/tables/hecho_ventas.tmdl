@@ -1,9 +1,11 @@
 table hecho_ventas
+	lineageTag: ae739de9-b925-456e-9131-88a3fba1edaf
 
 	column id_hecho_venta
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 77a1f146-5923-4141-9aac-6ea05656c4c5
 		summarizeBy: none
 		sourceColumn: id_hecho_venta
 
@@ -11,6 +13,7 @@ table hecho_ventas
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: da9e1258-a9b3-49fb-ba12-711edd234f7c
 		summarizeBy: none
 		sourceColumn: id_tiempo
 
@@ -18,6 +21,7 @@ table hecho_ventas
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 3df993da-7c5c-48c1-8c31-827e83c681d9
 		summarizeBy: none
 		sourceColumn: id_producto
 
@@ -25,6 +29,7 @@ table hecho_ventas
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 2ed4fee5-5148-4d2e-867f-264c63c7e6e6
 		summarizeBy: none
 		sourceColumn: id_jornada
 
@@ -32,6 +37,7 @@ table hecho_ventas
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 03fb3206-6112-480f-a451-813f6dcd0bd8
 		summarizeBy: none
 		sourceColumn: id_forma_pago
 
@@ -39,6 +45,7 @@ table hecho_ventas
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 3135a088-6e08-42db-859f-d282aaaa82bd
 		summarizeBy: none
 		sourceColumn: id_promocion
 
@@ -46,54 +53,63 @@ table hecho_ventas
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 1b49d027-400e-4bcc-b03a-018e4bf014c1
 		summarizeBy: none
 		sourceColumn: id_sabor
 
 	column id_venta
 		dataType: string
+		lineageTag: 50f71fa0-b62f-42e5-8092-f36f7f0befb9
 		summarizeBy: none
 		sourceColumn: id_venta
 
 	column linea
 		dataType: int64
 		formatString: 0
+		lineageTag: 53629acd-7210-4d68-a913-b7fc5776eeef
 		summarizeBy: none
 		sourceColumn: linea
 
 	column cantidad
 		dataType: int64
 		formatString: 0
+		lineageTag: 70091544-06ca-4958-8bf8-56bed6d30f77
 		summarizeBy: none
 		sourceColumn: cantidad
 
 	column valor
 		dataType: double
 		formatString: $ #,##0.00
+		lineageTag: ca497d75-6ac0-4f28-9050-0297bfee3125
 		summarizeBy: none
 		sourceColumn: valor
 
 	column valor_lista
 		dataType: double
 		formatString: $ #,##0.00
+		lineageTag: 87a55c67-eb5f-4bc2-be1e-6be982f4c59f
 		summarizeBy: none
 		sourceColumn: valor_lista
 
 	column descuento
 		dataType: double
 		formatString: $ #,##0.00
+		lineageTag: 8deea271-8832-4a61-9727-a19ad2dfc42a
 		summarizeBy: none
 		sourceColumn: descuento
 
 	column es_pedido
 		dataType: boolean
+		lineageTag: 68b45746-6fb4-42e3-bbfa-4ab9de0e63de
 		summarizeBy: none
 		sourceColumn: es_pedido
 
 	partition hecho_ventas = m
 		mode: import
 		source =
-			let
-			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
-			    Nav = Source{[Schema = "dw", Item = "hecho_ventas"]}[Data]
-			in
-			    Nav
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+				    Nav = Source{[Schema = "dw", Item = "hecho_ventas"]}[Data]
+				in
+				    Nav
+

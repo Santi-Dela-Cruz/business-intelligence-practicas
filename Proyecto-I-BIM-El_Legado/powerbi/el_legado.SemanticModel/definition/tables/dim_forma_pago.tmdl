@@ -1,22 +1,26 @@
 table dim_forma_pago
+	lineageTag: 4356aa91-aa40-434b-8acc-126b9ea72389
 
 	column id_forma_pago
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: b91c1f43-e722-49ad-9ebc-f38bda06d616
 		summarizeBy: none
 		sourceColumn: id_forma_pago
 
 	column forma_pago
 		dataType: string
+		lineageTag: a1be77fd-1c19-47da-be14-0d8d5ff7a1b3
 		summarizeBy: none
 		sourceColumn: forma_pago
 
 	partition dim_forma_pago = m
 		mode: import
 		source =
-			let
-			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
-			    Nav = Source{[Schema = "dw", Item = "dim_forma_pago"]}[Data]
-			in
-			    Nav
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+				    Nav = Source{[Schema = "dw", Item = "dim_forma_pago"]}[Data]
+				in
+				    Nav
+

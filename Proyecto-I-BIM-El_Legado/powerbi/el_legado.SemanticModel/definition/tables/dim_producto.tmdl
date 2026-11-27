@@ -1,40 +1,48 @@
 table dim_producto
+	lineageTag: b34f855d-3806-4fa9-bc89-ef640c84dece
 
 	column id_producto
 		dataType: int64
 		isHidden
 		formatString: 0
+		lineageTag: 0ec4f756-bff7-40c2-96fd-8dcbae08c17a
 		summarizeBy: none
 		sourceColumn: id_producto
 
 	column producto
 		dataType: string
+		lineageTag: 18f04d3f-8b96-4087-b37b-5bdf5c78a5c2
 		summarizeBy: none
 		sourceColumn: producto
 
 	column categoria
 		dataType: string
+		lineageTag: 7c15d68f-298a-417b-90e7-770d719769b9
 		summarizeBy: none
 		sourceColumn: categoria
 
 	column precio_lista
 		dataType: double
 		formatString: $ #,##0.00
+		lineageTag: 0327df52-9301-46e0-ae93-9844b9bf6145
 		summarizeBy: none
 		sourceColumn: precio_lista
 
 	column entra_en_produccion
 		dataType: boolean
+		lineageTag: ba1b63bb-a214-45e9-ad75-d3db1d522022
 		summarizeBy: none
 		sourceColumn: entra_en_produccion
 
 	column es_pan
 		dataType: boolean
+		lineageTag: b2936e1a-2db8-4f9b-98b6-1fc5404ec43e
 		summarizeBy: none
 		sourceColumn: es_pan
 
 	column es_temporada
 		dataType: boolean
+		lineageTag: 03e2ef6f-cbf6-4a49-bdf2-c674e3d517ab
 		summarizeBy: none
 		sourceColumn: es_temporada
 
@@ -51,21 +59,26 @@ table dim_producto
 			        "Mantener"
 			    )
 		dataType: string
+		lineageTag: 536728a6-2b17-4a92-a687-0aaf08bbf7d6
 		summarizeBy: none
 
 	hierarchy Catalogo
+		lineageTag: 1e11fb69-fd60-4dfb-ac76-a107d896c331
 
 		level Categoria
+			lineageTag: 2fee4195-b819-4182-b807-09d06512a093
 			column: categoria
 
 		level Producto
+			lineageTag: f1dca446-8903-4c3c-bf82-bd17dbaf3b3c
 			column: producto
 
 	partition dim_producto = m
 		mode: import
 		source =
-			let
-			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
-			    Nav = Source{[Schema = "dw", Item = "dim_producto"]}[Data]
-			in
-			    Nav
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+				    Nav = Source{[Schema = "dw", Item = "dim_producto"]}[Data]
+				in
+				    Nav
+

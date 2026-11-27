@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "el_legado"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "32b9467e-5439-4cb0-b68b-6bb7b8c4872d"
+  }
+}

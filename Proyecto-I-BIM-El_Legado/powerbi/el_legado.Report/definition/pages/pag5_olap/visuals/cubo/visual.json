@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "cubo",
   "position": {
     "x": 230,
@@ -13,49 +13,6 @@
     "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Rows": {
-          "projections": [
-            {
-              "field": {
-                "HierarchyLevel": {
-                  "Expression": {
-                    "Hierarchy": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "dim_producto"
-                        }
-                      },
-                      "Hierarchy": "Catalogo"
-                    }
-                  },
-                  "Level": "Categoria"
-                }
-              },
-              "queryRef": "dim_producto.Catalogo.Categoria",
-              "nativeQueryRef": "Categoria",
-              "active": true
-            },
-            {
-              "field": {
-                "HierarchyLevel": {
-                  "Expression": {
-                    "Hierarchy": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "dim_producto"
-                        }
-                      },
-                      "Hierarchy": "Catalogo"
-                    }
-                  },
-                  "Level": "Producto"
-                }
-              },
-              "queryRef": "dim_producto.Catalogo.Producto",
-              "nativeQueryRef": "Producto"
-            }
-          ]
-        },
         "Columns": {
           "projections": [
             {
@@ -95,7 +52,8 @@
                 }
               },
               "queryRef": "dim_tiempo.Calendario.Semana",
-              "nativeQueryRef": "Semana"
+              "nativeQueryRef": "Semana",
+              "active": false
             },
             {
               "field": {
@@ -114,7 +72,52 @@
                 }
               },
               "queryRef": "dim_tiempo.Calendario.Fecha",
-              "nativeQueryRef": "Fecha"
+              "nativeQueryRef": "Fecha",
+              "active": false
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_producto"
+                        }
+                      },
+                      "Hierarchy": "Catalogo"
+                    }
+                  },
+                  "Level": "Categoria"
+                }
+              },
+              "queryRef": "dim_producto.Catalogo.Categoria",
+              "nativeQueryRef": "Categoria",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_producto"
+                        }
+                      },
+                      "Hierarchy": "Catalogo"
+                    }
+                  },
+                  "Level": "Producto"
+                }
+              },
+              "queryRef": "dim_producto.Catalogo.Producto",
+              "nativeQueryRef": "Producto",
+              "active": false
             }
           ]
         },
@@ -152,7 +155,82 @@
         }
       }
     },
-    "drillFilterOtherVisuals": true,
+    "expansionStates": [
+      {
+        "roles": [
+          "Rows"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "dim_producto.Catalogo.Categoria"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_producto"
+                    }
+                  },
+                  "Property": "categoria"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dim_producto.Catalogo.Producto"
+            ],
+            "isCollapsed": true,
+            "isPinned": true
+          }
+        ],
+        "root": {}
+      },
+      {
+        "roles": [
+          "Columns"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "dim_tiempo.Calendario.Mes"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_tiempo"
+                    }
+                  },
+                  "Property": "nombre_mes"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dim_tiempo.Calendario.Semana"
+            ],
+            "isCollapsed": true,
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dim_tiempo.Calendario.Fecha"
+            ],
+            "isCollapsed": true
+          }
+        ],
+        "root": {}
+      }
+    ],
     "visualContainerObjects": {
       "title": [
         {
@@ -174,6 +252,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

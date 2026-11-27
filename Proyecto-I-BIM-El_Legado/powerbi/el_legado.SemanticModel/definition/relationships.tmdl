@@ -33,3 +33,4 @@ relationship 65394eb9-40b6-59a2-91ea-8d09706061e4
 relationship 7efbd1fd-b16b-5f27-9924-4ad3c4136885
 	fromColumn: hecho_produccion.id_sabor
 	toColumn: dim_sabor.id_sabor
+
