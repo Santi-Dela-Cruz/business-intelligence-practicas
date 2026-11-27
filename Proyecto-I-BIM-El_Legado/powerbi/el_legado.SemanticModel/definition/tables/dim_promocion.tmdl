@@ -1,0 +1,32 @@
+table dim_promocion
+
+	column id_promocion
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_promocion
+
+	column promocion
+		dataType: string
+		summarizeBy: none
+		sourceColumn: promocion
+
+	column tipo
+		dataType: string
+		summarizeBy: none
+		sourceColumn: tipo
+
+	column descripcion
+		dataType: string
+		summarizeBy: none
+		sourceColumn: descripcion
+
+	partition dim_promocion = m
+		mode: import
+		source =
+			let
+			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+			    Nav = Source{[Schema = "dw", Item = "dim_promocion"]}[Data]
+			in
+			    Nav

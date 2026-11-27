@@ -1,0 +1,35 @@
+relationship 9db16559-f403-53e2-8bf6-82d7586dc271
+	fromColumn: hecho_ventas.id_tiempo
+	toColumn: dim_tiempo.id_tiempo
+
+relationship 53a6f8ea-74b9-5862-97ec-ccf64247737b
+	fromColumn: hecho_ventas.id_producto
+	toColumn: dim_producto.id_producto
+
+relationship c3b2cf91-0668-5095-bbdb-5974f2c99cf1
+	fromColumn: hecho_ventas.id_jornada
+	toColumn: dim_jornada.id_jornada
+
+relationship 081e538c-eb89-53f0-8d92-9d319f8c38d6
+	fromColumn: hecho_ventas.id_forma_pago
+	toColumn: dim_forma_pago.id_forma_pago
+
+relationship d5b9e7f4-444d-55b3-94a4-67d257d6225a
+	fromColumn: hecho_ventas.id_promocion
+	toColumn: dim_promocion.id_promocion
+
+relationship 11fef425-549a-5ebc-b5aa-cb4c778ed489
+	fromColumn: hecho_ventas.id_sabor
+	toColumn: dim_sabor.id_sabor
+
+relationship a55fbafe-172d-50fe-8a06-1fb20b6dc32b
+	fromColumn: hecho_produccion.id_tiempo
+	toColumn: dim_tiempo.id_tiempo
+
+relationship 65394eb9-40b6-59a2-91ea-8d09706061e4
+	fromColumn: hecho_produccion.id_producto
+	toColumn: dim_producto.id_producto
+
+relationship 7efbd1fd-b16b-5f27-9924-4ad3c4136885
+	fromColumn: hecho_produccion.id_sabor
+	toColumn: dim_sabor.id_sabor

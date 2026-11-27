@@ -1,0 +1,107 @@
+table dim_tiempo
+	dataCategory: Time
+
+	column id_tiempo
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_tiempo
+
+	column fecha
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column anio
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: anio
+
+	column mes
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: mes
+
+	column nombre_mes
+		dataType: string
+		summarizeBy: none
+		sourceColumn: nombre_mes
+		sortByColumn: mes
+
+	column dia
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: dia
+
+	column num_semana
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: num_semana
+
+	column num_dia_semana
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: num_dia_semana
+
+	column nombre_dia
+		dataType: string
+		summarizeBy: none
+		sourceColumn: nombre_dia
+		sortByColumn: num_dia_semana
+
+	column es_fin_semana
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: es_fin_semana
+
+	column es_feriado
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: es_feriado
+
+	column nombre_feriado
+		dataType: string
+		summarizeBy: none
+		sourceColumn: nombre_feriado
+
+	column es_temporada_difuntos
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: es_temporada_difuntos
+
+	column abre_panaderia
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: abre_panaderia
+
+	hierarchy Calendario
+
+		level Mes
+			column: nombre_mes
+
+		level Semana
+			column: num_semana
+
+		level Fecha
+			column: fecha
+
+	partition dim_tiempo = m
+		mode: import
+		source =
+			let
+			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+			    Nav = Source{[Schema = "dw", Item = "dim_tiempo"]}[Data]
+			in
+			    Nav

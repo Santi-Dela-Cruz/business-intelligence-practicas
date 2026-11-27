@@ -1,0 +1,71 @@
+table dim_producto
+
+	column id_producto
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_producto
+
+	column producto
+		dataType: string
+		summarizeBy: none
+		sourceColumn: producto
+
+	column categoria
+		dataType: string
+		summarizeBy: none
+		sourceColumn: categoria
+
+	column precio_lista
+		dataType: double
+		formatString: $ #,##0.00
+		summarizeBy: none
+		sourceColumn: precio_lista
+
+	column entra_en_produccion
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: entra_en_produccion
+
+	column es_pan
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: es_pan
+
+	column es_temporada
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: es_temporada
+
+	column 'Perfil hornada' =
+			VAR m = CALCULATE ( [% Merma] )
+			VAR a = CALCULATE ( [% Dias agotado] )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( m ), "Fuera de hornada",
+			        m > 0.22 && a > 0.5, "Demanda errática",
+			        m > 0.22, "Bajar hornada",
+			        a > 0.5, "Subir hornada",
+			        "Mantener"
+			    )
+		dataType: string
+		summarizeBy: none
+
+	hierarchy Catalogo
+
+		level Categoria
+			column: categoria
+
+		level Producto
+			column: producto
+
+	partition dim_producto = m
+		mode: import
+		source =
+			let
+			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+			    Nav = Source{[Schema = "dw", Item = "dim_producto"]}[Data]
+			in
+			    Nav

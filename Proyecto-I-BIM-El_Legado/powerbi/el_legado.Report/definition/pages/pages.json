@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "pag1_resumen",
+    "pag2_hornada",
+    "pag3_difuntos",
+    "pag4_tarde",
+    "pag5_olap",
+    "pag6_calidad"
+  ],
+  "activePageName": "pag1_resumen"
+}

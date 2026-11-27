@@ -1,0 +1,22 @@
+table dim_sabor
+
+	column id_sabor
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_sabor
+
+	column sabor
+		dataType: string
+		summarizeBy: none
+		sourceColumn: sabor
+
+	partition dim_sabor = m
+		mode: import
+		source =
+			let
+			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+			    Nav = Source{[Schema = "dw", Item = "dim_sabor"]}[Data]
+			in
+			    Nav

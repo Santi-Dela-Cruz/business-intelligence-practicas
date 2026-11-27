@@ -1,0 +1,22 @@
+table dim_forma_pago
+
+	column id_forma_pago
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_forma_pago
+
+	column forma_pago
+		dataType: string
+		summarizeBy: none
+		sourceColumn: forma_pago
+
+	partition dim_forma_pago = m
+		mode: import
+		source =
+			let
+			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+			    Nav = Source{[Schema = "dw", Item = "dim_forma_pago"]}[Data]
+			in
+			    Nav

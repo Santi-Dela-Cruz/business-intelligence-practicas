@@ -1,0 +1,19 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+
+	annotation __PBI_TimeIntelligenceEnabled = 0
+
+	annotation PBI_QueryOrder = ["_Medidas", "dim_tiempo", "dim_producto", "dim_jornada", "dim_forma_pago", "dim_promocion", "dim_sabor", "hecho_ventas", "hecho_produccion", "rechazos"]
+
+ref table _Medidas
+ref table dim_tiempo
+ref table dim_producto
+ref table dim_jornada
+ref table dim_forma_pago
+ref table dim_promocion
+ref table dim_sabor
+ref table hecho_ventas
+ref table hecho_produccion
+ref table rechazos

@@ -1,0 +1,1033 @@
+id_produccion;fecha;producto;sabor;cantidad
+P-00001;16-09-26;Ingerto;-;13
+P-00002;16-09-26;Gusano;-;15
+P-00003;16-09-26;Reventadas;-;25
+P-00004;16-09-26;Cachito;-;20
+P-00005;16-09-26;Dulces;-;15
+P-00006;16-09-26;ambateno;-;19
+P-00007;16-09-26;enrrollado;-;25
+P-00008;16-09-26;Pan de chocolate;-;3
+P-00009;16-09-26;molde;-;15
+P-00010;16-09-26;Empanadas;-;35
+P-00011;16-09-26;Boemios;-;1
+P-00012;16-09-26;Integrales;-;14
+P-00013;16-09-26;pan de yema ;-;10
+P-00014;16-09-26;pan de ajonjoli;-;4
+P-00015;16-09-26;Guahua;guaya;1
+P-00016;16-09-26;Guahua;manja;1
+P-00017;16-09-26;guagua;Chocolate;1
+P-00018;Jueves-17-09-26;Cachos;-;19
+P-00019;Jueves-17-09-26;pan choco;-;3
+P-00020;Jueves-17-09-26;empanada;-;15
+P-00021;Jueves-17-09-26;Reventado ;-;25
+P-00022;Jueves-17-09-26;Gusanos;-;15
+P-00023;Jueves-17-09-26;Ambalos;-;20
+P-00024;Jueves-17-09-26;Injerto;-;12
+P-00025;Jueves-17-09-26;pan integral;-;16
+P-00026;Jueves-17-09-26;Yema;-;14
+P-00027;Martes-17-09-26;Dulce;-;15
+P-00028;Martes-17-09-26;Enrollados;-;25
+P-00029;Jueves-17-09-26;molde;-;3
+P-00030;Jueves-17-09-26;pan de ajonjoli;-;4
+P-00031;Jueves-17-09-26;Bohemio;-;1
+P-00032;Jueves-17-09-26;Guagua;Chocolate;10
+P-00033;Jueves-17-09-26;Guahua;Mora;12
+P-00034;Jueves-17-09-26;cuadrar con Don Carlos;-;
+P-00035;Viernes 18/09/26;Integral;-;15
+P-00036;Viernes 18/09/26;pan de yema;-;15
+P-00037;Viernes 18/09/26;ambato;-;22
+P-00038;Viernes 18/09/26;Cachitos;-;20
+P-00039;Viernes 18/09/26;Bohemios;-;1
+P-00040;Viernes 18/09/26;Empanada queso;-;16
+P-00041;Viernes 18/09/26;pan choco;-;3
+P-00042;Viernes 18/09/26;Masa madre molde;-;3
+P-00043;Viernes 18/09/26;Gusanito;-;18
+P-00044;Viernes 18/09/26;ajonjoli;-;5
+P-00045;Viernes 18/09/26;dulce;-;17
+P-00046;Viernes 18/09/26;enrrolado;-;30
+P-00047;Viernes 18/09/26;Reventado;-;25
+P-00048;Viernes 18/09/26;Ingerto;-;15
+P-00049;Viernes 18/09/26;Guaguas de pan;guaya;1
+P-00050;Viernes 18/09/26;guagua;manja;1
+P-00051;Viernes 18/09/26;guagua;Chocolate;1
+P-00052;19-sept-26;pan de yema;-;18
+P-00053;19-sept-26;enrollado;-;35
+P-00054;19-sept-26;rebentado;-;35
+P-00055;19-sept-26;Gusanitos;-;22
+P-00056;19-sept-26;dulce;-;20
+P-00057;19-sept-26;molde;-;4
+P-00058;19-sept-26;Ambato;-;25
+P-00059;19-sept-26;cachito;-;25
+P-00060;19-sept-26;bohemio;-;1
+P-00061;19-sept-26;Ajonjolí;-;5
+P-00062;19-sept-26;Pan de chocolate;-;4
+P-00063;19-sept-26;Ingerto;-;16
+P-00064;19-sept-26;integral ;-;21
+P-00065;19-sept-26;empanada de queso;-;20
+P-00066;19-sept-26;guaguas;Guayaba;1
+P-00067;19-sept-26;Guagua;Manjar;1
+P-00068;19-sept-26;Guagua;Chocolate;1
+P-00069;20-sept-26;pan integral;-;11
+P-00070;20-sept-26;empanada;-;10
+P-00071;20-sept-26;Dulces;-;10
+P-00072;20-sept-26;pan de yema;-;9
+P-00073;20-sept-26;ambateno;-;15
+P-00074;20-sept-26;boemio;-;1
+P-00075;20-sept-26;cachito;-;27
+P-00076;20-sept-26;enrrollado;-;18
+P-00077;20-sept-26;Chocolate pan;-;2
+P-00078;20-sept-26;Ingeritos;-;8
+P-00079;20-sept-26;Molde;-;12
+P-00080;20-sept-26;reventado;-;31
+P-00081;20-sept-26;Ajonjoli;-;3
+P-00082;20-sept-26;Gusanitos;-;12
+P-00083;Lunes 21/09/26;Gusanito;-;15
+P-00084;Lunes 21/09/26;Integrales;-;15
+P-00085;Lunes 21/09/26;Bohemios;-;1
+P-00086;Lunes 21/09/26;Ingerito;-;10
+P-00087;Lunes 21/09/26;Reventados;-;45
+P-00088;Lunes 21/09/26;Molde;-;18
+P-00089;Lunes 21/09/26;Empanadas;-;12
+P-00090;Lunes 21/09/26;Cachito;-;15
+P-00091;Lunes 21/09/26;pan choco;-;3
+P-00092;Lunes 21/09/26;Yemas;-;11
+P-00093;Lunes 21/09/26;Ambato;-;18
+P-00094;Lunes 21/09/26;Pan dulce;-;13
+P-00095;Lunes 21/09/26;Ajonjolí;-;4
+P-00096;Lunes 21/09/26;enrollado;-;22
+P-00097;Lunes 21/09/26;Guaguas de pan;manja;10
+P-00098;Lunes 21/09/26;Guaguas;Chocolate;12
+P-00099;Lunes 21/09/26;Guahua;mora;12
+P-00100;22-sept-26;pan dulce;-;15
+P-00101;22-sept-26;Gusanito;-;17
+P-00102;22-sept-26;enrollado;-;25
+P-00103;22-sept-26;pan de yema;-;10
+P-00104;22-sept-26;Ambalos;-;19
+P-00105;22-sept-26;Masa madre molde;-;2
+P-00106;22-sept-26; Ajonjolí;-;4
+P-00107;22-sept-26;Bohemios;-;1
+P-00108;22-sept-26;Pan de chocolate;-;3
+P-00109;22-sept-26;  Empanada;-;14
+P-00110;22-sept-26;Injertos;-;10
+P-00111;22-sept-26;Cachito;-;15
+P-00112;22-sept-26;Reventadas;-;25
+P-00113;22-sept-26;pan integral ;-;13
+P-00114;22-sept-26;Guagua;Guayaba;1
+P-00115;22-sept-26;Guaguas de pan;Manjar;1
+P-00116;23-sept-26;Ingeritos;-;12
+P-00117;23-sept-26;yema;-;14
+P-00118;23-sept-26;Pan de chocolate;-;3
+P-00119;23-sept-26;Ajonjoli;-;4
+P-00119;23-sept-26;Ajonjoli;-;4
+P-00120;23-sept-26;Reventadas;-;25
+P-00121;23-sept-26;Molde;-;3
+P-00122;23-sept-26;dulce;-;15
+P-00123;23-sept-26; Integrales;-;15
+P-00124;23-sept-26;Gusano;-;16
+P-00125;23-sept-26;Enrollado;-;27
+P-00126;23-sept-26;Ambatos;-;20
+P-00127;23-sept-26;empanada de queso;-;13
+P-00128;23-sept-26;cacho;-;17
+P-00129;23-sept-26;boemio;-;1
+P-00130;23-sept-26;Guaguas de pan;guaya;1
+P-00131;23-sept-26;Guagua;Manjar;1
+P-00132;Jueves-24-09-26;empanada;-;15
+P-00133;Jueves-24-09-26;reventado;-;28
+P-00134;Jueves-24-09-26; pan choco;-;3
+P-00135;Jueves-24-09-26;ajonjoli;-;4
+P-00136;Jueves-24-09-26;yema;-;15
+P-00137;Jueves-24-09-26;Ingeritos;-;15
+P-00138;Jueves-24-09-26;Gusano;-;20
+P-00139;Jueves-24-09-26;bohemio;-;1
+P-00140;Jueves-24-09-26;Cachitos;-;20
+P-00141;Jueves-24-09-26;ambato;-;20
+P-00142;Jueves-24-09-26;pan dulce;-;14
+P-00143;Jueves-24-09-26;enrollado;-;30
+P-00144;Jueves-24-09-26;Integral;-;15
+P-00145;Jueves-24-09-26;Pan de molde;-;3
+P-00146;Jueves-24-09-26;guagua;guaya;11
+P-00147;25-09-26;Integral;-;15
+P-00148;25-09-26;  molde;-;3
+P-00149;25-09-26;Empanada;-;15
+P-00150;25-09-26;Boemios;-;1
+P-00151;25-09-26;pan de yema;-;14
+P-00152;25-09-26;rebentado;-;30
+P-00153;25-09-26;Cachito;-;20
+P-00154;25-09-26;ingerto ;-;14
+P-00155;25-09-26;gusanito;-;20
+P-00156;25-09-26;Dulce;-;15
+P-00157;25-09-26;Pan chocolate;-;3
+P-00158;25-09-26;Ambatos;-;20
+P-00159;25-09-26;Enrollados;-;31
+P-00160;25-09-26;Ajonjolí;-;4
+P-00161;25-09-26;guagua;guayaba;1
+P-00162;25-09-26;guagua;manja;12
+P-00163;26-sept-26;Yemas;-;20
+P-00164;26-sept-26;pan choco;-;4
+P-00165;26-sept-26;Bohemio ;-;1
+P-00166;26-sept-26;Dulces;-;20
+P-00167;26-sept-26;Pan de molde;-;3
+P-00168;26-sept-26;enrollado;-;35
+P-00169;26-sept-26;Cachito;-;22
+P-00170;26-sept-26;Empanada;-;20
+P-00171;26-sept-26;Ajonjoli;-;6
+P-00172;26-sept-26;Ambalos;-;25
+P-00173;26-sept-26;pan integral;-;21
+P-00174;26-sept-26;Gusano;-;25
+P-00175;26-sept-26;Injerto;-;15
+P-00176;26-sept-26;Reventadas;-;35
+P-00177;Domingo-27-09-26; pan de yema;-;9
+P-00178;Domingo-27-09-26;Ingerito;-;8
+P-00179;Domingo-27-09-26;empanada;-;10
+P-00180;Domingo-27-09-26;Ajonjoli;-;3
+P-00181;Domingo-27-09-26;molde;-;2
+P-00182;Domingo-27-09-26;Pan chocolate;-;2
+P-00183;Domingo-27-09-26;Ambateño;-;13
+P-00183;Domingo-27-09-26;Ambateño;-;13
+P-00184;Domingo-27-09-26;Reventadas;-;19
+P-00185;Domingo-27-09-26;Enrollado;-;15
+P-00186;Domingo-27-09-26;Gusanitos;-;10
+P-00187;Domingo-27-09-26;dulce;-;11
+P-00188;Martes-27-09-26;cachito;-;10
+P-00189;Lunes-27-09-26;Bohemios;-;1
+P-00190;Domingo-27-09-26;Integral;-;10
+P-00191;Viernes-27-09-26;Guaguas de pan;Guayaba;12
+P-00192;Domingo-27-09-26;Guagua;manja;12
+P-00193;28-09-26;yema;-;11
+P-00194;28-09-26;Molde;-;22
+P-00195;28-09-26;Empanada queso;-;15
+P-00196;28-09-26;Reventados;-;23
+P-00197;28-09-26;integral;-;13
+P-00197;28-09-26;integral;-;13
+P-00198;28-09-26;cacho;-;15
+P-00199;28-09-26;Ajonjoli;-;4
+P-00200;28-09-26;Pan de chocolate;-;3
+P-00201;28-09-26;Injerto;-;10
+P-00202;28-09-26;Dulce;-;15
+P-00203;28-09-26;Enrrollados;-;38
+P-00204;28-09-26;Gusanito;-;16
+P-00205;28-09-26;Ambateño;-;19
+P-00206;28-09-26;Bohemios;-;1
+P-00207;Martes-29-09-26;Pan de chocolate;-;3
+P-00208;Martes-29-09-26;Yemas;-;13
+P-00209;Martes-29-09-26;  pan integral;-;15
+P-00210;Martes-29-09-26;Cachos;-;15
+P-00211;Martes-29-09-26;Boemios;-;1
+P-00212;Martes-29-09-26;Empanadas;-;13
+P-00213;Martes-29-09-26;Enrrollados;-;25
+P-00214;Martes-29-09-26;dulce ;-;15
+P-00215;Martes-29-09-26;Ingerito;-;10
+P-00216;Martes-29-09-26;Reventados;-;25
+P-00217;Martes-29-09-26;Gusanos;-;17
+P-00218;Martes-29-09-26;Ambatos;-;34
+P-00219;Martes-29-09-26;ajonjoli;-;4
+P-00220;Martes-29-09-26;molde;-;13
+P-00221;Martes-29-09-26;Guahua;guaya;1
+P-00222;30-sept-26;boemio;-;1
+P-00223;30-sept-26;Empanadas;-;15
+P-00224;30-sept-26;Enrollados;-;40
+P-00225;30-sept-26;Pan de molde;-;23
+P-00226;30-sept-26;Ingerto;-;11
+P-00227;30-sept-26;Cachito;-;15
+P-00228;30-sept-26;  pan dulce;-;15
+P-00229;30-sept-26;Ambateño;-;20
+P-00230;30-sept-26;Chocolate pan;-;3
+P-00231;30-sept-26;Gusanitos;-;17
+P-00232;30-sept-26;pan de yema;-;15
+P-00233;30-sept-26;integral;-;14
+P-00234;30-sept-26;Reventado;-;34
+P-00235;30-sept-26;Ajonjolí;-;4
+P-00236;Jueves 01/10/26;enrrollado;-;25
+P-00237;Jueves 01/10/26;integral;-;15
+P-00237;Jueves 01/10/26;integral;-;15
+P-00238;Jueves 01/10/26;rebentado;-;26
+P-00239;Jueves 01/10/26;pan choco;-;3
+P-00240;Jueves 01/10/26;Boemios;-;1
+P-00241;Jueves 01/10/26;Empanadas;-;15
+P-00242;Jueves 01/10/26;Pan dulce;-;15
+P-00243;Jueves 01/10/26;pan de yema;-;14
+P-00244;Jueves 01/10/26; Pan de molde;-;3
+P-00245;Jueves 01/10/26;Cachitos;-;18
+P-00246;Jueves 01/10/26;pan de ajonjoli;-;4
+P-00247;Jueves 01/10/26;Gusanito;-;17
+P-00248;Jueves 01/10/26;Ingerto;-;15
+P-00249;Jueves 01/10/26;Ambatos;-;21
+P-00250;Jueves 01/10/26;Guaguas de pan;guayaba;2
+P-00251;Jueves 01/10/26;guagua;manjar;2
+P-00252;Jueves 01/10/26;Guahua;choco;2
+P-00253;Viernes-02-10-26;Yema;-;15
+P-00254;Viernes-02-10-26;integral;-;17
+P-00255;Viernes-02-10-26;  pan de ajonjoli;-;5
+P-00256;Viernes-02-10-26;gusanito;-;20
+P-00257;Viernes-02-10-26;Ingeritos;-;15
+P-00258;Viernes-02-10-26;Pan de molde;-;3
+P-00259;Viernes-02-10-26;enrollado;-;30
+P-00260;Viernes-02-10-26;Cachos;-;19
+P-00261;Jueves-02-10-26;Dulce;-;15
+P-00262;Viernes-02-10-26;reventado;-;30
+P-00263;Viernes-02-10-26;Bohemio;-;1
+P-00264;Viernes-02-10-26;Pan chocolate;-;3
+P-00265;Viernes-02-10-26;Empanadas;-;15
+P-00266;Viernes-02-10-26;Ambalos;-;22
+P-00267;Viernes-02-10-26; guaguas;Guayaba;3
+P-00268;Viernes-02-10-26;guaguas;manjar;2
+P-00269;Viernes-02-10-26;Guahua;Chocolate;2
+P-00270;Sabado-03-10-26;Dulce;-;20
+P-00271;Sabado-03-10-26;Reventadas;-;35
+P-00272;Sabado-03-10-26;ambato;-;27
+P-00273;Sabado-03-10-26;Ingeritos;-;16
+P-00274;Sabado-03-10-26;Ajonjolí;-;6
+P-00275;Sabado-03-10-26;Bohemio;-;1
+P-00276;Sabado-03-10-26;Pan chocolate;-;4
+P-00277;Sabado-03-10-26;yema;-;18
+P-00278;Sabado-03-10-26;Pan de molde;-;4
+P-00279;Sabado-03-10-26;Cachitos;-;24
+P-00280;Sabado-03-10-26;Gusanos;-;22
+P-00281;Sabado-03-10-26;Empanada queso;-;20
+P-00282;Viernes-03-10-26;enrrollado;-;36
+P-00283;Sabado-03-10-26;Integral;-;22
+P-00283;Sabado-03-10-26;Integral;-;22
+P-00284;Sabado-03-10-26;Guahua;guayaba;3
+P-00285;Sabado-03-10-26;guaguas;manjar;3
+P-00286;Sabado-03-10-26;Guaguas de pan;choco;2
+P-00287;Domingo 04/10/26;integral;-;10
+P-00288;Domingo 04/10/26;gusanito;-;10
+P-00289;Domingo 04/10/26;Molde;-;2
+P-00290;Domingo 04/10/26;Ajonjoli;-;3
+P-00291;Domingo 04/10/26;Ambateño;-;15
+P-00292;Domingo 04/10/26;empanada de queso;-;9
+P-00293;Domingo 04/10/26;enrollado;-;20
+P-00294;Domingo 04/10/26;ingerto;-;9
+P-00295;Domingo 04/10/26;Bohemios;-;1
+P-00296;Viernes 04/10/26;Reventados;-;20
+P-00297;Domingo 04/10/26;Pan dulce ;-;10
+P-00298;Domingo 04/10/26;Cachito;-;12
+P-00299;Viernes 04/10/26;pan de yema;-;9
+P-00300;Domingo 04/10/26; Pan de chocolate;-;2
+P-00301;Domingo 04/10/26; guagua;guaya;3
+P-00302;Domingo 04/10/26;guagua;manjar;2
+P-00303;Domingo 04/10/26;Guaguas de pan;chocolate;2
+P-00304;Lunes 05/10/26;reventado;-;25
+P-00305;Lunes 05/10/26;Ajonjolí;-;4
+P-00306;Lunes 05/10/26;Cachito;-;15
+P-00307;Lunes 05/10/26;empanada de queso;-;15
+P-00308;Lunes 05/10/26;Pan de molde;-;3
+P-00309;Lunes 05/10/26;Enrrollados;-;25
+P-00310;Lunes 05/10/26;Dulces;-;13
+P-00311;Miercoles 05/10/26;Gusano;-;15
+P-00312;Lunes 05/10/26;Pan chocolate;-;3
+P-00313;Lunes 05/10/26;ingerto;-;11
+P-00314;Lunes 05/10/26;pan de yema;-;11
+P-00315;Lunes 05/10/26;Boemios;-;1
+P-00316;Lunes 05/10/26;integral;-;13
+P-00317;Lunes 05/10/26;Ambalos;-;18
+P-00318;Lunes 05/10/26;Guaguas de pan;Guayaba;2
+P-00319;Lunes 05/10/26;Guagua;manjar;2
+P-00320;Lunes 05/10/26;Guaguas de pan;chocolate;1
+P-00321;Lunes 05/10/26;comprar manteca;-;
+P-00322;Martes 06/10/26;Gusano;-;16
+P-00323;Martes 06/10/26;Cachito;-;17
+P-00324;Martes 06/10/26;pan integral;-;15
+P-00325;Martes 06/10/26;Injertos;-;11
+P-00326;Martes 06/10/26;Yema;-;10
+P-00327;Martes 06/10/26;rebentado;-;25
+P-00328;Martes 06/10/26;empanada de queso;-;15
+P-00329;Martes 06/10/26;enrrolado;-;24
+P-00330;Martes 06/10/26;pan dulce;-;13
+P-00331;Martes 06/10/26;Ajonjoli;-;4
+P-00332;Martes 06/10/26;bohemio;-;1
+P-00333;Martes 06/10/26;Ambato;-;20
+P-00334;Martes 06/10/26;molde;-;3
+P-00335;Martes 06/10/26;Pan chocolate;-;3
+P-00336;Martes 06/10/26;Guagua;Guayaba;2
+P-00337;Martes 06/10/26;Guaguas de pan;manjar;2
+P-00338;Martes 06/10/26;Guagua;chocolate;2
+P-00339;07-10-26;Gusanitos;-;18
+P-00340;07-10-26;Pan chocolate;-;3
+P-00341;07-10-26;Ingerito;-;12
+P-00342;07-10-26;integral;-;15
+P-00343;07-10-26;bohemio;-;1
+P-00344;07-10-26;Molde;-;3
+P-00345;07-10-26;rebentado;-;26
+P-00346;07-10-26; Ambateño;-;20
+P-00347;07-10-26;Yemas;-;15
+P-00348;07-10-26;Ajonjolí;-;4
+P-00349;07-10-26;Pan dulce;-;15
+P-00350;07-10-26;empanada de queso;-;15
+P-00351;07-10-26;Enrollados;-;26
+P-00352;07-10-26;cacho;-;18
+P-00353;07-10-26; guagua;Guayaba;14
+P-00354;07-10-26;Guahua;manja;14
+P-00355;07-10-26;Guagua;Chocolate;1
+P-00356;Jueves-08-10-26;Empanadas;-;15
+P-00357;Jueves-08-10-26;Ambalos;-;20
+P-00358;Jueves-08-10-26;yema;-;15
+P-00359;Jueves-08-10-26;enrollado;-;25
+P-00360;Jueves-08-10-26;Bohemio;-;1
+P-00361;Jueves-08-10-26;cacho;-;39
+P-00362;Jueves-08-10-26;Ingeritos;-;12
+P-00363;Jueves-08-10-26;Pan dulce;-;15
+P-00364;Martes-08-10-26;pan choco ;-;3
+P-00365;Jueves-08-10-26;Ajonjolí;-;4
+P-00366;Jueves-08-10-26;Masa madre molde;-;3
+P-00366;Jueves-08-10-26;Masa madre molde;-;3
+P-00367;Jueves-08-10-26;Integral;-;15
+P-00368;Jueves-08-10-26;Reventados;-;40
+P-00369;Jueves-08-10-26;Gusanito;-;20
+P-00370;Jueves-08-10-26;Guahua;Guayaba;14
+P-00371;Jueves-08-10-26;Guaguas ;Manjar;14
+P-00372;Jueves-08-10-26;Guaguas de pan;chocolate;13
+P-00373;Sabado 10/10/26;Integrales;-;20
+P-00374;Sabado 10/10/26;Bohemio;-;1
+P-00375;Sabado 10/10/26;Enrrollados;-;35
+P-00376;Sabado 10/10/26; Empanadas;-;20
+P-00377;Sabado 10/10/26;Ajonjolí;-;5
+P-00378;Sabado 10/10/26;Yemas;-;20
+P-00379;Sabado 10/10/26;Dulce;-;20
+P-00380;Sabado 10/10/26;Gusanito;-;24
+P-00381;Sabado 10/10/26;Injertos;-;17
+P-00382;Sabado 10/10/26;Ambatos ;-;27
+P-00383;Sabado 10/10/26;Molde;-;4
+P-00384;Sabado 10/10/26;rebentado;-;35
+P-00385;Sabado 10/10/26;cachito;-;25
+P-00386;Sabado 10/10/26;pan choco;-;4
+P-00387;Sabado 10/10/26;Guaguas de pan;guayaba;3
+P-00388;Sabado 10/10/26;Guaguas de pan;manjar;2
+P-00389;Sabado 10/10/26;guaguas;choco;2
+P-00390;Domingo-11-10-26;empanada;-;9
+P-00391;Domingo-11-10-26;Integrales;-;10
+P-00392;Domingo-11-10-26;Ambato;-;15
+P-00393;Domingo-11-10-26;Reventados;-;18
+P-00394;Domingo-11-10-26;Ingeritos;-;8
+P-00395;Domingo-11-10-26;pan de ajonjoli;-;3
+P-00396;Domingo-11-10-26;Enrollados;-;31
+P-00397;Domingo-11-10-26;gusanito ;-;10
+P-00397;Domingo-11-10-26;gusanito ;-;10
+P-00398;Domingo-11-10-26;dulce;-;10
+P-00399;Domingo-11-10-26;cachito;-;33
+P-00400;Domingo-11-10-26;Yema;-;9
+P-00401;Domingo-11-10-26;Molde;-;12
+P-00402;Domingo-11-10-26;Boemios;-;1
+P-00403;Domingo-11-10-26;pan choco;-;2
+P-00404;Domingo-11-10-26;guagua;guayaba;2
+P-00405;Domingo-11-10-26;guaguas;manjar;2
+P-00406;Domingo-11-10-26;guagua;Chocolate;2
+P-00407;12-oct-26;Empanada;-;15
+P-00408;12-oct-26;Gusanitos;-;15
+P-00409;12-oct-26;rebentado;-;24
+P-00410;12-oct-26;Boemios;-;1
+P-00411;12-oct-26;dulce;-;12
+P-00412;12-oct-26;Enrrollados;-;24
+P-00413;12-oct-26;pan de ajonjoli;-;4
+P-00414;12-oct-26;Integrales;-;15
+P-00415;12-oct-26;cachito;-;[Revisar]
+P-00416;12-oct-26;Molde;-;3
+P-00417;12-oct-26;Ingerito;-;11
+P-00418;12-oct-26;Pan chocolate;-;3
+P-00419;12-oct-26;Ambato;-;15
+P-00420;12-oct-26; yema;-;10
+P-00421;12-oct-26;Guaguas;guayaba;2
+P-00422;12-oct-26;Guaguas;Manjar;2
+P-00423;12-oct-26;Guahua;choco;1
+P-00424;13-oct-26;Injertos;-;10
+P-00425;13-oct-26;pan choco;-;3
+P-00426;13-oct-26;Gusanitos;-;17
+P-00427;13-oct-26;enrrolado;-;25
+P-00428;13-oct-26;pan de yema;-;10
+P-00429;13-oct-26;Empanada queso;-;12
+P-00430;13-oct-26;rebentado;-;24
+P-00431;13-oct-26;Dulces;-;15
+P-00432;13-oct-26;Ajonjolí;-;4
+P-00433;13-oct-26;integral;-;15
+P-00434;13-oct-26;Ambateño;-;19
+P-00435;13-oct-26;Boemios;-;1
+P-00436;13-oct-26;Pan de molde;-;3
+P-00437;13-oct-26;cachito;-;15
+P-00438;13-oct-26;Guaguas de pan;Guayaba;2
+P-00439;13-oct-26;guagua;manjar;2
+P-00440;13-oct-26;Guahua;choco;2
+P-00441;14-10-26;gusanito;-;16
+P-00442;14-10-26;pan dulce;-;14
+P-00443;14-10-26;bohemio;-;1
+P-00444;14-10-26;pan choco;-;3
+P-00445;14-10-26;Yemas;-;15
+P-00446;14-10-26;molde;-;3
+P-00447;14-10-26;Ambateño;-;19
+P-00448;14-10-26;Reventadas;-;25
+P-00449;14-10-26;cachito;-;15
+P-00449;14-10-26;cachito;-;15
+P-00450;14-10-26;enrrolado;-;25
+P-00451;14-10-26;pan integral;-;15
+P-00452;14-10-26;Injerto;-;12
+P-00453;14-10-26;ajonjoli;-;4
+P-00454;14-10-26;Empanadas;-;15
+P-00455;14-10-26;Guagua;Guayaba;2
+P-00456;14-10-26;Guahua;manjar;2
+P-00457;14-10-26;Guaguas;chocolate;1
+P-00458;Jueves-15-10-26;Ingerto;-;13
+P-00459;Jueves-15-10-26;pan dulce;-;15
+P-00460;Jueves-15-10-26;Ajonjolí;-;4
+P-00461;Jueves-15-10-26;boemio;-;1
+P-00462;Jueves-15-10-26;rebentado;-;25
+P-00463;Jueves-15-10-26;  Yema;-;14
+P-00464;Jueves-15-10-26;pan integral;-;15
+P-00465;Jueves-15-10-26;Masa madre molde;-;3
+P-00466;Jueves-15-10-26;Cachito;-;16
+P-00467;Jueves-15-10-26;Ambateño;-;20
+P-00468;Jueves-15-10-26;empanada de queso;-;14
+P-00469;Jueves-15-10-26;enrrolado;-;30
+P-00470;Jueves-15-10-26;Gusanitos;-;15
+P-00471;Jueves-15-10-26;Pan chocolate;-;3
+P-00472;Jueves-15-10-26;Guaguas de pan;Guayaba;2
+P-00473;Jueves-15-10-26;Guahua;Manjar;1
+P-00474;Jueves-15-10-26;Guahua;choco;1
+P-00475;Viernes 16/10/26;Enrrollados;-;26
+P-00476;Viernes 16/10/26;reventado;-;29
+P-00477;Viernes 16/10/26;Empanadas;-;16
+P-00478;Viernes 16/10/26;Gusanitos;-;20
+P-00479;Viernes 16/10/26;pan choco;-;4
+P-00480;Viernes 16/10/26;dulce;-;15
+P-00481;Viernes 16/10/26;cachito;-;20
+P-00482;Viernes 16/10/26;Moldes;-;13
+P-00483;Viernes 16/10/26;yema;-;14
+P-00484;Viernes 16/10/26;ajonjoli;-;5
+P-00485;Viernes 16/10/26;bohemio;-;[Revisar]
+P-00486;Viernes 16/10/26;Ingeritos ;-;15
+P-00487;Viernes 16/10/26;pan integral;-;16
+P-00488;Viernes 16/10/26;ambato;-;37
+P-00489;Viernes 16/10/26;guagua;guaya;6
+P-00490;Viernes 16/10/26;Guahua;manja;5
+P-00491;Viernes 16/10/26;Guaguas;choco;17
+P-00492;Viernes 16/10/26;guaguas;mora;12
+P-00493;17-oct-26;Chocolate pan;-;4
+P-00494;17-oct-26;bohemio;-;1
+P-00495;17-oct-26;gusanito;-;25
+P-00496;17-oct-26;pan de ajonjoli;-;5
+P-00497;17-oct-26;Reventadas;-;34
+P-00498;17-oct-26;enrollado;-;35
+P-00499;17-oct-26;Masa madre molde;-;4
+P-00500;17-oct-26;Injertos;-;16
+P-00501;17-oct-26;Cachos;-;25
+P-00502;17-oct-26;Ambateño;-;25
+P-00503;17-oct-26;pan integral;-;20
+P-00504;17-oct-26;empanada de queso ;-;19
+P-00505;17-oct-26;Dulce;-;20
+P-00506;17-oct-26;Yemas;-;20
+P-00507;17-oct-26;Guagua;Guayaba;17
+P-00508;17-oct-26;Guaguas de pan;manja;19
+P-00509;17-oct-26;Guaguas de pan;Chocolate;36
+P-00510;17-oct-26;guagua;mora;14
+P-00511;18-oct-26;integral;-;10
+P-00512;18-oct-26;cacho;-;11
+P-00513;18-oct-26;Dulce;-;10
+P-00514;18-oct-26;pan de yema;-;10
+P-00515;18-oct-26;rebentado;-;17
+P-00516;18-oct-26;pan de ajonjoli;-;3
+P-00517;18-oct-26;Empanada;-;9
+P-00518;18-oct-26;Ingerto;-;9
+P-00519;18-oct-26;Ambateño;-;15
+P-00520;18-oct-26;enrrolado;-;20
+P-00521;18-oct-26;Pan chocolate;-;2
+P-00522;18-oct-26;molde;-;2
+P-00523;18-oct-26;bohemio;-;1
+P-00524;18-oct-26;gusanito;-;10
+P-00525;18-oct-26;guaguas;guaya;6
+P-00526;18-oct-26;Guaguas;manjar;5
+P-00527;18-oct-26;guagua;Chocolate;5
+P-00528;18-oct-26;Guaguas;mora;2
+P-00529;19-10-26;pan de yema;-;10
+P-00530;19-10-26;pan dulce ;-;15
+P-00531;19-10-26;Empanadas;-;13
+P-00532;19-10-26;pan integral;-;13
+P-00533;19-10-26;  Reventadas;-;25
+P-00534;19-10-26;Ambateño;-;15
+P-00535;19-10-26;Gusanito;-;15
+P-00536;19-10-26;enrollado;-;23
+P-00537;19-10-26;Pan de chocolate;-;3
+P-00538;19-10-26;Ingeritos;-;10
+P-00539;19-10-26;Ajonjoli;-;3
+P-00540;19-10-26;Pan de molde;-;3
+P-00541;19-10-26;Cachos;-;17
+P-00542;19-10-26;bohemio;-;1
+P-00543;19-10-26;Guaguas;guayaba;5
+P-00544;19-10-26;Guagua;Manjar;4
+P-00545;19-10-26;guaguas;chocolate;4
+P-00546;19-10-26;Guahua;mora;1
+P-00547;20-oct-26;Ingerto;-;10
+P-00548;20-oct-26;Empanada queso;-;13
+P-00549;20-oct-26;Yemas;-;10
+P-00550;20-oct-26;pan de ajonjoli;-;4
+P-00551;20-oct-26;Enrollado;-;25
+P-00552;20-oct-26;Dulces;-;15
+P-00553;20-oct-26;Integral;-;15
+P-00554;20-oct-26;Boemios;-;1
+P-00555;20-oct-26;Cachito;-;17
+P-00556;20-oct-26;gusanito;-;15
+P-00557;20-oct-26;Reventadas;-;25
+P-00558;20-oct-26;Masa madre molde;-;3
+P-00559;20-oct-26;Pan chocolate;-;3
+P-00560;20-oct-26;Ambato;-;15
+P-00561;20-oct-26;Guaguas;guayaba;4
+P-00562;20-oct-26;Guaguas de pan;manjar;4
+P-00563;20-oct-26;Guaguas;Chocolate;4
+P-00564;20-oct-26;Guaguas;mora;1
+P-00565;21-oct-26;Dulce;-;16
+P-00566;21-oct-26;Moldes;-;3
+P-00567;21-oct-26;pan de ajonjoli;-;4
+P-00568;21-oct-26;integral;-;15
+P-00569;21-oct-26;enrrollado;-;24
+P-00570;21-oct-26;Ambato;-;18
+P-00571;21-oct-26;Pan chocolate;-;3
+P-00572;21-oct-26;Yemas;-;14
+P-00573;21-oct-26;Injertos;-;13
+P-00574;21-oct-26;Reventado;-;24
+P-00575;21-oct-26;Gusano;-;15
+P-00576;21-oct-26;boemio;-;1
+P-00577;21-oct-26;Cachos;-;17
+P-00578;21-oct-26;empanada;-;15
+P-00579;21-oct-26;guagua;guaya;20
+P-00580;21-oct-26;guagua;manjar;16
+P-00581;21-oct-26;guagua;chocolate;3
+P-00582;21-oct-26;Guagua;mora;11
+P-00583;Jueves-22-10-26;pan de ajonjoli;-;4
+P-00584;Jueves-22-10-26;Pan de chocolate;-;3
+P-00585;Jueves-22-10-26;pan integral;-;15
+P-00586;Jueves-22-10-26;empanada de queso;-;15
+P-00587;Jueves-22-10-26;dulce;-;15
+P-00588;Jueves-22-10-26;enrollado;-;30
+P-00589;Jueves-22-10-26;Masa madre molde;-;3
+P-00590;Jueves-22-10-26;gusanito;-;18
+P-00591;Jueves-22-10-26;Reventado;-;30
+P-00592;Jueves-22-10-26;Bohemios;-;1
+P-00593;Jueves-22-10-26;Cachito ;-;15
+P-00594;Jueves-22-10-26;Ingerito;-;10
+P-00595;Jueves-22-10-26;ambateno;-;19
+P-00596;Jueves-22-10-26;pan de yema;-;14
+P-00597;Jueves-22-10-26;Guahua;Guayaba;4
+P-00598;Jueves-22-10-26;Guahua;manja;16
+P-00599;Jueves-22-10-26;Guagua;Chocolate;4
+P-00600;Jueves-22-10-26;Guagua;mora;14
+P-00601;23-oct-26;Ajonjolí;-;4
+P-00602;23-oct-26;Gusano;-;20
+P-00603;23-oct-26;Ambalos;-;22
+P-00604;23-oct-26;Yemas;-;14
+P-00605;23-oct-26;Pan de chocolate;-;3
+P-00606;23-oct-26;Integrales;-;20
+P-00607;23-oct-26;Ingerito;-;15
+P-00608;23-oct-26;Cachitos;-;30
+P-00609;23-oct-26;Empanada;-;15
+P-00610;23-oct-26;  enrollado;-;45
+P-00611;23-oct-26;Reventado;-;30
+P-00612;23-oct-26;bohemio;-;1
+P-00613;23-oct-26;Pan dulce;-;17
+P-00614;23-oct-26;Moldes;-;3
+P-00615;23-oct-26;Guaguas de pan;guaya;6
+P-00616;23-oct-26;guagua;manja;18
+P-00617;23-oct-26;guaguas;choco;20
+P-00618;23-oct-26;Guahua;mora;2
+P-00619;Sabado 24/10/26;integral;-;20
+P-00620;Sabado 24/10/26;Molde;-;4
+P-00621;Sabado 24/10/26;Bohemios;-;1
+P-00622;Sabado 24/10/26;Yema;-;19
+P-00623;Sabado 24/10/26;Enrollados;-;40
+P-00624;Sabado 24/10/26;pan choco;-;4
+P-00625;Sabado 24/10/26;Gusanos;-;23
+P-00626;Sabado 24/10/26;ambato;-;25
+P-00627;Sabado 24/10/26;ajonjoli;-;5
+P-00628;Sabado 24/10/26;empanada de queso;-;20
+P-00629;Sabado 24/10/26;Dulce;-;20
+P-00630;Sabado 24/10/26;rebentado;-;37
+P-00631;Sabado 24/10/26;Ingeritos;-;20
+P-00632;Sabado 24/10/26;cacho;-;25
+P-00633;Sabado 24/10/26;Guaguas de pan;guaya;8
+P-00634;Sabado 24/10/26;guagua;manja;6
+P-00635;Sabado 24/10/26;guaguas;chocolate;5
+P-00636;Sabado 24/10/26;Guaguas de pan;mora;2
+P-00637;25-10-26;Pan chocolate;-;2
+P-00638;25-10-26;Pan de molde;-;2
+P-00639;25-10-26;Dulce;-;10
+P-00640;25-10-26;empanada;-;10
+P-00641;25-10-26;Ambatos;-;14
+P-00642;25-10-26;Yema;-;10
+P-00643;25-10-26;Integrales;-;10
+P-00644;25-10-26;ingerto;-;8
+P-00645;25-10-26;enrrollado;-;20
+P-00646;25-10-26;Reventado;-;18
+P-00647;25-10-26;Ajonjolí;-;3
+P-00648;25-10-26;cacho ;-;10
+P-00649;25-10-26;Bohemio;-;1
+P-00650;25-10-26;Gusanito;-;15
+P-00651;25-10-26;Guaguas;Guayaba;27
+P-00652;25-10-26;Guagua;manjar;9
+P-00653;25-10-26;guagua;choco;31
+P-00654;25-10-26;Guagua;mora;3
+P-00655;Lunes-26-10-26;Gusanos;-;15
+P-00656;Lunes-26-10-26;Reventadas;-;23
+P-00657;Lunes-26-10-26;pan choco;-;3
+P-00658;Lunes-26-10-26;Empanada queso;-;25
+P-00659;Lunes-26-10-26;ambateno;-;19
+P-00660;Lunes-26-10-26;Enrollados;-;25
+P-00661;Lunes-26-10-26;Ingerto;-;10
+P-00662;Lunes-26-10-26;Yemas;-;11
+P-00663;Lunes-26-10-26;cachito;-;27
+P-00664;Lunes-26-10-26;Molde;-;3
+P-00665;Lunes-26-10-26;Bohemios;-;1
+P-00666;Lunes-26-10-26;Dulces;-;14
+P-00667;Miercoles-26-10-26;Ajonjoli;-;4
+P-00668;Lunes-26-10-26;Integrales;-;15
+P-00669;Lunes-26-10-26;Guaguas;guayaba;10
+P-00670;Lunes-26-10-26;Guahua;manjar;43
+P-00671;Lunes-26-10-26;Guahua;choco;5
+P-00672;Lunes-26-10-26;Guaguas;Mora;23
+P-00673;27-10-26;integral;-;15
+P-00674;27-10-26;Masa madre molde;-;2
+P-00675;27-10-26;enrrolado;-;25
+P-00676;27-10-26; Gusano;-;15
+P-00677;27-10-26;Ingeritos;-;11
+P-00678;27-10-26;reventado;-;24
+P-00679;27-10-26;Ajonjolí;-;4
+P-00680;27-10-26;Ambato;-;20
+P-00681;27-10-26;Cachitos;-;15
+P-00682;27-10-26;pan choco;-;3
+P-00683;27-10-26;Empanada;-;15
+P-00684;27-10-26;Boemios;-;1
+P-00685;27-10-26;Pan dulce;-;15
+P-00686;27-10-26;Yema;-;12
+P-00687;27-10-26;Guagua;guayaba;9
+P-00688;27-10-26;guaguas;Manjar;21
+P-00689;27-10-26;Guahua;chocolate;22
+P-00690;27-10-26; Guahua;mora;3
+P-00691;Miercoles-28-10-26;Enrrollados;-;27
+P-00692;Miercoles-28-10-26;gusanito;-;15
+P-00693;Miercoles-28-10-26;Ambateño;-;20
+P-00694;Miercoles-28-10-26;Pan de chocolate;-;3
+P-00695;Miercoles-28-10-26;Ajonjolí;-;4
+P-00696;Miercoles-28-10-26;  cachito;-;17
+P-00697;Miercoles-28-10-26;Masa madre molde;-;3
+P-00698;Miercoles-28-10-26;boemio;-;1
+P-00699;Miercoles-28-10-26;reventado;-;25
+P-00700;Miercoles-28-10-26;Pan dulce;-;15
+P-00701;Miercoles-28-10-26;pan integral;-;15
+P-00702;Miercoles-28-10-26;Injerto;-;10
+P-00703;Miercoles-28-10-26;Empanadas;-;15
+P-00704;Miercoles-28-10-26;Yema;-;13
+P-00705;Miercoles-28-10-26;Guaguas de pan;Guayaba;11
+P-00706;Miercoles-28-10-26;guagua;manjar;18
+P-00707;Miercoles-28-10-26;Guagua;Chocolate;30
+P-00708;Miercoles-28-10-26;guaguas;Mora;2
+P-00709;29-oct-26;ajonjoli;-;4
+P-00710;29-oct-26;Yemas;-;15
+P-00711;29-oct-26;Ingerto;-;15
+P-00712;29-oct-26;Pan chocolate;-;3
+P-00713;29-oct-26;Cachitos;-;15
+P-00714;29-oct-26;Ambalos;-;20
+P-00715;29-oct-26;Enrrollados;-;26
+P-00716;29-oct-26;Molde;-;3
+P-00717;29-oct-26;Dulce;-;15
+P-00718;29-oct-26;Gusano;-;20
+P-00719;29-oct-26;Reventado;-;25
+P-00720;29-oct-26;boemio;-;1
+P-00721;29-oct-26;empanada de queso;-;14
+P-00722;29-oct-26;Integrales;-;17
+P-00723;29-oct-26;Guahua;guaya;9
+P-00724;29-oct-26;Guahua ;manja;32
+P-00725;29-oct-26;Guahua;choco;35
+P-00726;29-oct-26;Guaguas;mora;39
+P-00727;30-10-26;pan de ajonjoli;-;4
+P-00728;30-10-26;dulce;-;16
+P-00729;30-10-26;Bohemios;-;1
+P-00730;30-10-26;Reventado;-;30
+P-00731;30-10-26;Yema;-;15
+P-00732;30-10-26;Enrrollados;-;42
+P-00733;30-10-26;Gusanito;-;20
+P-00734;30-10-26;Integral;-;20
+P-00735;30-10-26;ambato;-;30
+P-00736;30-10-26;Injerto;-;13
+P-00737;30-10-26;Chocolate pan;-;3
+P-00738;30-10-26;molde;-;3
+P-00739;30-10-26;Empanada;-;35
+P-00740;30-10-26;Cachitos;-;47
+P-00741;30-10-26;guaguas;Guayaba;20
+P-00742;30-10-26;Guahua;Manjar;37
+P-00743;30-10-26;Guaguas;chocolate;46
+P-00744;30-10-26;Guaguas de pan;Mora;20
+P-00745;31-10-26;Pan dulce;-;15
+P-00746;31-10-26;bohemio;-;1
+P-00747;31-10-26;Chocolate pan;-;[Revisar]
+P-00748;31-10-26;empanada;-;15
+P-00749;31-10-26;enrollado;-;30
+P-00750;31-10-26;integral;-;16
+P-00751;31-10-26;Injerto;-;12
+P-00752;31-10-26;Gusano;-;19
+P-00753;31-10-26;cachito;-;18
+P-00754;31-10-26;rebentado;-;25
+P-00755;31-10-26;Ajonjolí;-;4
+P-00756;31-10-26;Molde;-;3
+P-00757;31-10-26;Ambato;-;20
+P-00758;31-10-26;yema;-;13
+P-00759;31-10-26;Guaguas;guaya;37
+P-00760;31-10-26;Guahua;manja;50
+P-00761;31-10-26; Guaguas de pan;choco;60
+P-00762;31-10-26;Guaguas de pan;mora;35
+P-00763;Domingo-01-11-26;cachito;-;9
+P-00764;Domingo-01-11-26;pan de yema;-;7
+P-00765;Domingo-01-11-26;gusanito;-;9
+P-00766;Domingo-01-11-26;pan dulce;-;7
+P-00767;Domingo-01-11-26;Ajonjolí;-;2
+P-00768;Domingo-01-11-26;Chocolate pan;-;1
+P-00769;Domingo-01-11-26;enrrolado;-;15
+P-00770;Domingo-01-11-26;Empanadas;-;7
+P-00771;Domingo-01-11-26;Ingerto;-;7
+P-00772;Domingo-01-11-26;Ambato;-;11
+P-00773;Domingo-01-11-26;integral;-;7
+P-00774;Domingo-01-11-26;rebentado;-;12
+P-00775;Domingo-01-11-26;Moldes;-;1
+P-00776;Domingo-01-11-26;Bohemio;-;1
+P-00777;Domingo-01-11-26;guagua;guaya;96
+P-00778;Domingo-01-11-26;Guaguas;Manjar;35
+P-00779;Domingo-01-11-26;guagua;chocolate;61
+P-00780;Domingo-01-11-26; Guahua;mora;49
+P-00781;Lunes-02-11-26;Integral;-;9
+P-00782;Lunes-02-11-26;Gusano;-;10
+P-00783;Lunes-02-11-26;dulce;-;10
+P-00784;Lunes-02-11-26;Masa madre molde;-;2
+P-00784;Lunes-02-11-26;Masa madre molde;-;2
+P-00785;Lunes-02-11-26;Bohemios;-;1
+P-00786;Lunes-02-11-26;  pan choco;-;2
+P-00787;Lunes-02-11-26;yema;-;9
+P-00788;Lunes-02-11-26;rebentado;-;17
+P-00789;Lunes-02-11-26;ambato;-;10
+P-00790;Lunes-02-11-26;Enrollados;-;15
+P-00791;Lunes-02-11-26;ingerto;-;7
+P-00792;Lunes-02-11-26;empanada de queso;-;9
+P-00793;Lunes-02-11-26;Cachitos;-;10
+P-00794;Lunes-02-11-26;pan de ajonjoli;-;3
+P-00795;Lunes-02-11-26;guagua;guayaba;147
+P-00796;Lunes-02-11-26;Guahua;manjar;54
+P-00797;Lunes-02-11-26;Guaguas de pan;choco;149
+P-00798;Lunes-02-11-26;Guagua;mora;97
+P-00799;03-nov-26;Dulce;-;10
+P-00800;03-nov-26;Ambato;-;15
+P-00801;03-nov-26;Reventados;-;20
+P-00802;03-nov-26;Bohemio;-;1
+P-00803;03-nov-26;Pan chocolate;-;2
+P-00804;03-nov-26;Integral;-;12
+P-00805;03-nov-26;Empanada queso;-;11
+P-00806;03-nov-26;Yema;-;10
+P-00807;03-nov-26;Cachito;-;15
+P-00808;03-nov-26;enrollado;-;20
+P-00809;03-nov-26;ajonjoli;-;3
+P-00810;03-nov-26;Ingerto;-;10
+P-00811;03-nov-26;Molde;-;2
+P-00812;03-nov-26;gusanito;-;15
+P-00813;03-nov-26;Guaguas de pan;guaya;15
+P-00814;03-nov-26;Guaguas;Manjar;63
+P-00815;03-nov-26;Guahua;Chocolate;35
+P-00816;03-nov-26;Guahua;mora;51
+P-00817;Miercoles-04-11-26;ambato;-;20
+P-00818;Miercoles-04-11-26;pan integral;-;15
+P-00819;Miercoles-04-11-26;Yema;-;15
+P-00820;Miercoles-04-11-26;Bohemio;-;1
+P-00821;Miercoles-04-11-26;Enrollados;-;25
+P-00822;Miercoles-04-11-26;Gusanitos;-;15
+P-00823;Miercoles-04-11-26;Reventados;-;25
+P-00824;Miercoles-04-11-26;ingerto;-;10
+P-00825;Miercoles-04-11-26;cachito;-;35
+P-00826;Miercoles-04-11-26;Pan de chocolate;-;3
+P-00827;Miercoles-04-11-26;Molde ;-;15
+P-00828;Miercoles-04-11-26;  Empanada;-;14
+P-00829;Miercoles-04-11-26;Dulces;-;15
+P-00830;Miercoles-04-11-26;Ajonjolí;-;4
+P-00831;Miercoles-04-11-26;guagua;guayaba;5
+P-00832;Miercoles-04-11-26;guagua;manjar;3
+P-00833;Miercoles-04-11-26;Guagua;chocolate;3
+P-00834;Miercoles-04-11-26;Guahua;Mora;1
+P-00835;Jueves 05/11/26;  Ambateño;-;20
+P-00836;Martes 05/11/26;Gusanito;-;[Revisar]
+P-00837;Jueves 05/11/26;Injertos;-;15
+P-00838;Jueves 05/11/26;dulce;-;15
+P-00839;Jueves 05/11/26;Pan de molde;-;3
+P-00840;Jueves 05/11/26;Yema;-;15
+P-00841;Jueves 05/11/26;Ajonjolí;-;4
+P-00842;Miercoles 05/11/26;pan choco;-;3
+P-00843;Jueves 05/11/26;Reventados;-;25
+P-00844;Jueves 05/11/26;enrrollado;-;28
+P-00845;Martes 05/11/26;Bohemio;-;1
+P-00846;Jueves 05/11/26;Integral;-;15
+P-00847;Jueves 05/11/26;Cachos;-;20
+P-00848;Sabado 05/11/26;Empanada;-;15
+P-00849;Jueves 05/11/26;guagua;guaya;14
+P-00850;Jueves 05/11/26;Guaguas;manjar;3
+P-00851;Sabado 05/11/26;Guaguas de pan;Chocolate;3
+P-00852;Jueves 05/11/26;Guaguas de pan;mora;1
+P-00853;Viernes 06/11/26;boemio ;-;1
+P-00854;Viernes 06/11/26;enrollado;-;29
+P-00855;Viernes 06/11/26;pan choco;-;3
+P-00856;Viernes 06/11/26;Empanadas;-;15
+P-00857;Viernes 06/11/26;pan de ajonjoli;-;5
+P-00858;Viernes 06/11/26;yema;-;15
+P-00859;Viernes 06/11/26;cacho;-;20
+P-00860;Viernes 06/11/26;integral;-;17
+P-00861;Viernes 06/11/26;Gusano;-;20
+P-00862;Viernes 06/11/26;Moldes;-;3
+P-00863;Viernes 06/11/26;Pan dulce ;-;16
+P-00864;Viernes 06/11/26;Ambalos;-;22
+P-00865;Viernes 06/11/26;Reventado;-;25
+P-00866;Viernes 06/11/26;Ingeritos;-;15
+P-00867;Viernes 06/11/26;Guaguas;Guayaba;5
+P-00868;Viernes 06/11/26;guagua;manjar;4
+P-00869;Viernes 06/11/26;Guahua;choco;3
+P-00870;Viernes 06/11/26;guaguas;mora;1
+P-00871;Sabado 07/11/26;Pan de molde;-;4
+P-00872;Sabado 07/11/26;Bohemios;-;1
+P-00873;Domingo 07/11/26;pan choco;-;4
+P-00874;Sabado 07/11/26;ingerto;-;15
+P-00875;Viernes 07/11/26;Reventadas;-;35
+P-00876;Sabado 07/11/26;Ambateño;-;25
+P-00877;Sabado 07/11/26;Cachitos;-;23
+P-00878;Sabado 07/11/26;Ajonjoli;-;6
+P-00879;Sabado 07/11/26;Integrales;-;20
+P-00880;Sabado 07/11/26;Enrrollados;-;35
+P-00881;Sabado 07/11/26;Gusanito;-;25
+P-00882;Sabado 07/11/26;empanada de queso;-;[Revisar]
+P-00883;Sabado 07/11/26;Yema;-;20
+P-00884;Sabado 07/11/26;Dulces;-;21
+P-00885;Sabado 07/11/26;guagua;guaya;6
+P-00886;Sabado 07/11/26;Guaguas de pan;manjar;6
+P-00887;Sabado 07/11/26;Guahua;choco;4
+P-00888;Jueves 07/11/26;Guagua;Mora;2
+P-00889;08-11-26;Ingerito;-;9
+P-00890;08-11-26;enrollado;-;20
+P-00891;08-11-26;Integral ;-;11
+P-00892;08-11-26;Empanada queso;-;10
+P-00893;08-11-26;pan de ajonjoli;-;3
+P-00894;08-11-26;Gusano;-;10
+P-00895;08-11-26;Reventado;-;17
+P-00896;08-11-26;Bohemio;-;1
+P-00897;08-11-26;Molde;-;2
+P-00898;08-11-26;  Ambato;-;14
+P-00899;08-11-26;Yema;-;9
+P-00900;08-11-26;Pan de chocolate;-;2
+P-00901;08-11-26;Dulce;-;10
+P-00902;08-11-26;Cachito;-;10
+P-00903;08-11-26;Guaguas de pan;guayaba;4
+P-00904;08-11-26;Guahua;Manjar;5
+P-00905;08-11-26;Guagua;Chocolate;5
+P-00906;08-11-26;Guagua;mora;1
+P-00907;Domingo 09/11/26;cacho;-;16
+P-00908;Lunes 09/11/26;Ambateño;-;20
+P-00909;Lunes 09/11/26;pan de ajonjoli;-;4
+P-00910;Lunes 09/11/26;Pan de chocolate;-;3
+P-00911;Lunes 09/11/26;Integral;-;14
+P-00912;Lunes 09/11/26;Ingerito;-;10
+P-00913;Lunes 09/11/26;Enrollados;-;25
+P-00914;Lunes 09/11/26;Pan dulce;-;12
+P-00915;Lunes 09/11/26;yema;-;15
+P-00916;Lunes 09/11/26;Bohemio;-;1
+P-00917;Lunes 09/11/26;Masa madre molde;-;2
+P-00918;Lunes 09/11/26;Gusanitos;-;15
+P-00919;Lunes 09/11/26;Reventado;-;22
+P-00920;Lunes 09/11/26;Empanadas;-;10
+P-00921;Lunes 09/11/26;guaguas;Guayaba;1
+P-00922;Lunes 09/11/26;Guagua;manja;11
+P-00923;Lunes 09/11/26;guaguas;mora;12
+P-00924;Martes-10-11-26;ajonjoli;-;4
+P-00925;Martes-10-11-26;Gusanos;-;15
+P-00926;Martes-10-11-26;empanada de queso;-;14
+P-00927;Martes-10-11-26;yema;-;10
+P-00928;Martes-10-11-26;Pan de chocolate;-;3
+P-00929;Martes-10-11-26;Ambateño;-;19
+P-00930;Martes-10-11-26;Ingeritos;-;10
+P-00931;Martes-10-11-26;boemio;-;1
+P-00932;Martes-10-11-26;Enrollado;-;20
+P-00933;Martes-10-11-26;Cachitos;-;29
+P-00934;Martes-10-11-26;Moldes;-;12
+P-00935;Martes-10-11-26;rebentado;-;35
+P-00936;Martes-10-11-26;dulce;-;13
+P-00937;Martes-10-11-26;Integral;-;15
+P-00938;Jueves-10-11-26;guaguas;Guayaba;1
+P-00939;Martes-10-11-26;Guaguas;manjar;1
+P-00940;11-nov-26;Reventados;-;25
+P-00941;11-nov-26;Injertos;-;10
+P-00942;11-nov-26;Cachitos;-;25
+P-00943;11-nov-26;Integrales ;-;14
+P-00944;11-nov-26;Gusano;-;[Revisar]
+P-00945;11-nov-26;enrrollado;-;37
+P-00946;11-nov-26;empanada;-;30
+P-00947;11-nov-26;bohemio;-;1
+P-00948;11-nov-26;yema;-;13
+P-00949;11-nov-26;molde;-;13
+P-00950;11-nov-26;Ambato;-;20
+P-00951;11-nov-26;Ajonjolí;-;4
+P-00952;11-nov-26;Pan chocolate;-;3
+P-00953;11-nov-26;Pan dulce;-;14
+P-00954;11-nov-26;Guagua;guayaba;1
+P-00955;11-nov-26;Guaguas;Manjar;1
+P-00956;11-nov-26;guaguas;Chocolate;1
+P-00957;Jueves-12-11-26;Reventados;-;25
+P-00958;Jueves-12-11-26;Injertos;-;15
+P-00959;Jueves-12-11-26;Cachitos;-;18
+P-00960;Jueves-12-11-26;Integrales;-;15
+P-00961;Jueves-12-11-26;Pan chocolate;-;3
+P-00962;Jueves-12-11-26;enrrolado;-;25
+P-00963;Jueves-12-11-26;ajonjoli;-;4
+P-00964;Jueves-12-11-26;boemio;-;1
+P-00965;Jueves-12-11-26;Empanada queso;-;15
+P-00966;Jueves-12-11-26;Gusanito;-;17
+P-00967;Jueves-12-11-26;Ambateño;-;20
+P-00968;Jueves-12-11-26;Masa madre molde;-;3
+P-00969;Jueves-12-11-26;Pan dulce;-;15
+P-00970;Jueves-12-11-26;Yemas;-;15
+P-00971;Jueves-12-11-26;Guaguas de pan;Guayaba;2
+P-00972;Jueves-12-11-26;Guagua;Manjar;1
+P-00973;Jueves-12-11-26;Guagua;choco;1
+P-00974;Viernes 13/11/26;Reventado;-;26
+P-00975;Viernes 13/11/26;Integrales;-;15
+P-00976;Viernes 13/11/26;Dulce;-;15
+P-00977;Viernes 13/11/26;Yemas;-;15
+P-00978;Viernes 13/11/26;Pan chocolate;-;4
+P-00979;Viernes 13/11/26;Enrrollados;-;30
+P-00980;Viernes 13/11/26;Ingerto;-;15
+P-00981;Domingo 13/11/26;Cachos;-;20
+P-00982;Viernes 13/11/26;Gusano;-;20
+P-00983;Viernes 13/11/26;Pan de molde;-;3
+P-00984;Viernes 13/11/26;ajonjoli;-;5
+P-00985;Viernes 13/11/26;Empanadas;-;15
+P-00986;Miercoles 13/11/26;ambateno;-;25
+P-00987;Viernes 13/11/26;boemio;-;1
+P-00988;Viernes 13/11/26; Guaguas de pan;guaya;1
+P-00989;Viernes 13/11/26;Guaguas de pan;manja;1
+P-00990;Viernes 13/11/26;guaguas;choco;1
+P-00991;Sabado 14/11/26;Molde;-;4
+P-00992;Sabado 14/11/26;Yemas;-;19
+P-00993;Sabado 14/11/26;Dulces;-;20
+P-00994;Sabado 14/11/26;Gusanitos;-;25
+P-00995;Sabado 14/11/26;Injertos;-;16
+P-00996;Sabado 14/11/26;enrollado;-;35
+P-00997;Sabado 14/11/26;Pan de chocolate;-;4
+P-00998;Sabado 14/11/26;Empanada;-;18
+P-00999;Sabado 14/11/26;Ajonjolí;-;5
+P-01000;Sabado 14/11/26;integral;-;21
+P-01001;Sabado 14/11/26;Cachos;-;25
+P-01002;Sabado 14/11/26;Reventados;-;[Revisar]
+P-01003;Sabado 14/11/26;Ambatos;-;27
+P-01004;Sabado 14/11/26;Bohemio;-;1
+P-01005;Sabado 14/11/26;guaguas;guayaba;2
+P-01006;Sabado 14/11/26;Guaguas de pan;manja;2
+P-01007;Sabado 14/11/26;Guaguas;Chocolate;2
+P-01008;15-nov-26;cacho;-;15
+P-01009;15-nov-26;Enrollado;-;17
+P-01010;15-nov-26; Empanada queso;-;22
+P-01011;15-nov-26;  ingerto;-;9
+P-01012;15-nov-26;yema;-;9
+P-01013;15-nov-26;bohemio;-;1
+P-01014;15-nov-26;Ajonjoli;-;3
+P-01015;15-nov-26;ambato;-;27
+P-01016;15-nov-26;reventado;-;20
+P-01017;15-nov-26;Gusano;-;15
+P-01018;15-nov-26;Pan chocolate;-;2
+P-01019;15-nov-26;integral;-;10
+P-01020;15-nov-26;molde;-;17
+P-01021;15-nov-26;dulce;-;10
+P-01022;15-nov-26;guagua;guayaba;1
+P-01023;15-nov-26;Guagua;manja;1

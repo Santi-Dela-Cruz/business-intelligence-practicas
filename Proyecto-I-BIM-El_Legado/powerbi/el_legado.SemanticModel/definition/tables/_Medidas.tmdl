@@ -1,0 +1,145 @@
+table _Medidas
+
+	measure Ingreso = SUM ( hecho_ventas[valor] )
+		formatString: $ #,##0.00
+		displayFolder: Base
+
+	measure 'Unidades vendidas' = SUM ( hecho_ventas[cantidad] )
+		formatString: #,##0
+		displayFolder: Base
+
+	measure Tickets = DISTINCTCOUNT ( hecho_ventas[id_venta] )
+		formatString: #,##0
+		displayFolder: Base
+
+	measure 'Ticket medio' = DIVIDE ( [Ingreso], [Tickets] )
+		formatString: $ #,##0.00
+		displayFolder: Base
+
+	measure Descuento = SUM ( hecho_ventas[descuento] )
+		formatString: $ #,##0.00
+		displayFolder: Base
+
+	measure 'Dias con venta' = DISTINCTCOUNT ( hecho_ventas[id_tiempo] )
+		formatString: #,##0
+		displayFolder: Base
+
+	measure 'Ingreso por dia' = DIVIDE ( [Ingreso], [Dias con venta] )
+		formatString: $ #,##0.00
+		displayFolder: Base
+
+	measure 'Unidades horneadas' =
+			VAR FiltroNoAplicable =
+			    ISFILTERED ( dim_jornada[jornada] )
+			        || ISFILTERED ( dim_forma_pago[forma_pago] )
+			        || ISFILTERED ( dim_promocion[promocion] )
+			        || ISFILTERED ( dim_promocion[tipo] )
+			RETURN
+			    IF ( FiltroNoAplicable, BLANK (), SUM ( hecho_produccion[cantidad_producida] ) )
+		formatString: #,##0
+		displayFolder: Produccion
+
+	measure 'Horneado comparable' = CALCULATE ( [Unidades horneadas], KEEPFILTERS ( dim_producto[entra_en_produccion] = TRUE ) )
+		formatString: #,##0
+		displayFolder: Objetivo 1
+
+	measure 'Vendido comparable' = CALCULATE ( [Unidades vendidas], KEEPFILTERS ( dim_producto[entra_en_produccion] = TRUE ) )
+		formatString: #,##0
+		displayFolder: Objetivo 1
+
+	measure 'Merma unidades' = [Horneado comparable] - [Vendido comparable]
+		formatString: #,##0
+		displayFolder: Objetivo 1
+
+	measure '% Merma' = DIVIDE ( [Merma unidades], [Horneado comparable] )
+		formatString: 0.0%
+		displayFolder: Objetivo 1
+
+	measure '% Sell-through' = DIVIDE ( [Vendido comparable], [Horneado comparable] )
+		formatString: 0.0%
+		displayFolder: Objetivo 1
+
+	measure 'Merma USD' =
+			SUMX (
+			    SUMMARIZE ( dim_producto, dim_producto[producto], dim_producto[precio_lista] ),
+			    [Merma unidades] * dim_producto[precio_lista]
+			)
+		formatString: $ #,##0.00
+		displayFolder: Objetivo 1
+
+	measure 'Merma USD pan' = CALCULATE ( [Merma USD], KEEPFILTERS ( dim_producto[categoria] = "Pan" ) )
+		formatString: $ #,##0.00
+		displayFolder: Objetivo 1
+
+	measure 'Dias con hornada' = COUNTROWS ( SUMMARIZE ( hecho_produccion, dim_tiempo[fecha], dim_producto[producto] ) )
+		formatString: #,##0
+		displayFolder: Objetivo 1
+
+	measure 'Dias agotado' =
+			COUNTROWS (
+			    FILTER (
+			        SUMMARIZE ( hecho_produccion, dim_tiempo[fecha], dim_producto[producto] ),
+			        [Horneado comparable] > 0
+			            && [Vendido comparable] >= [Horneado comparable]
+			    )
+			)
+		formatString: #,##0
+		displayFolder: Objetivo 1
+
+	measure '% Dias agotado' = DIVIDE ( [Dias agotado], [Dias con hornada] )
+		formatString: 0.0%
+		displayFolder: Objetivo 1
+
+	measure 'Ingreso temporada' = CALCULATE ( [Ingreso], KEEPFILTERS ( dim_producto[categoria] = "Temporada" ) )
+		formatString: $ #,##0.00
+		displayFolder: Objetivo 2
+
+	measure '% Ingreso temporada' = DIVIDE ( [Ingreso temporada], [Ingreso] )
+		formatString: 0.0%
+		displayFolder: Objetivo 2
+
+	measure 'Guaguas vendidas' = CALCULATE ( [Unidades vendidas], KEEPFILTERS ( dim_producto[producto] = "Guagua de pan" ) )
+		formatString: #,##0
+		displayFolder: Objetivo 2
+
+	measure 'Guaguas horneadas' = CALCULATE ( [Unidades horneadas], KEEPFILTERS ( dim_producto[producto] = "Guagua de pan" ) )
+		formatString: #,##0
+		displayFolder: Objetivo 2
+
+	measure 'Pan horneado' = CALCULATE ( [Horneado comparable], KEEPFILTERS ( dim_producto[categoria] = "Pan" ) )
+		formatString: #,##0
+		displayFolder: Objetivo 2
+
+	measure 'Panes agotados' = CALCULATE ( [Dias agotado], KEEPFILTERS ( dim_producto[categoria] = "Pan" ) )
+		formatString: #,##0
+		displayFolder: Objetivo 2
+
+	measure '% del ingreso' = DIVIDE ( [Ingreso], CALCULATE ( [Ingreso], REMOVEFILTERS ( dim_jornada ) ) )
+		formatString: 0.0%
+		displayFolder: Objetivo 3
+
+	measure '% vendido en la mañana' =
+			DIVIDE (
+			    CALCULATE ( [Unidades vendidas], dim_jornada[jornada] = "Mañana" ),
+			    CALCULATE ( [Unidades vendidas], REMOVEFILTERS ( dim_jornada ) )
+			)
+		formatString: 0.0%
+		displayFolder: Objetivo 3
+
+	measure 'Filas rechazadas' = COUNTROWS ( rechazos )
+		formatString: #,##0
+		displayFolder: Calidad
+
+	column Column1
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Column1
+
+	partition _Medidas = m
+		mode: import
+		source =
+			let
+			    Source = #table(type table [Column1 = text], {})
+			in
+			    Source

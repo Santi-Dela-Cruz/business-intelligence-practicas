@@ -1,0 +1,43 @@
+table rechazos
+
+	column id_rechazo
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_rechazo
+
+	column origen
+		dataType: string
+		summarizeBy: none
+		sourceColumn: origen
+
+	column motivo
+		dataType: string
+		summarizeBy: none
+		sourceColumn: motivo
+
+	column id_registro
+		dataType: string
+		summarizeBy: none
+		sourceColumn: id_registro
+
+	column fila
+		dataType: string
+		summarizeBy: none
+		sourceColumn: fila
+
+	column cargado_en
+		dataType: dateTime
+		formatString: General Date
+		summarizeBy: none
+		sourceColumn: cargado_en
+
+	partition rechazos = m
+		mode: import
+		source =
+			let
+			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+			    Nav = Source{[Schema = "stg", Item = "rechazos"]}[Data]
+			in
+			    Nav

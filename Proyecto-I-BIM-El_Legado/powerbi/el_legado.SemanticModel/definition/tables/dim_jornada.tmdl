@@ -1,0 +1,30 @@
+table dim_jornada
+
+	column id_jornada
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_jornada
+
+	column jornada
+		dataType: string
+		summarizeBy: none
+		sourceColumn: jornada
+		sortByColumn: orden
+
+	column orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: orden
+
+	partition dim_jornada = m
+		mode: import
+		source =
+			let
+			    Source = PostgreSQL.Database("localhost:5432", "el_legado"),
+			    Nav = Source{[Schema = "dw", Item = "dim_jornada"]}[Data]
+			in
+			    Nav

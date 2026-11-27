@@ -1,0 +1,39 @@
+producto_canonico;categoria;precio_unitario;entra_en_produccion;variantes_en_cuaderno
+Enrollado;Pan;0.22;SI;Enrollado | Enrollados | enrollado | enrrollado | Enrrollados | enrrolado
+Cachito;Pan;0.22;SI;Cachito | Cachitos | cacho | Cachos | cachito
+Reventado;Pan;0.2;SI;Reventado | Reventados | reventado | rebentado | Reventadas
+Ambato;Pan;0.2;SI;Ambato | Ambatos | ambato | Ambateño | ambateno | Ambalos
+Yema;Pan;0.2;SI;Yema | Yemas | yema | pan de yema
+Integral;Pan;0.2;SI;Integral | Integrales | integral | pan integral
+Dulce;Pan;0.2;SI;Dulce | Pan dulce | pan dulce | dulce | Dulces
+Gusanito;Pan;0.17;SI;Gusanito | Gusanitos | gusanito | Gusano | Gusanos
+Injerto;Pan;0.1;SI;Injerto | Injertos | Ingerto | Ingerito | Ingeritos | ingerto
+Ajonjoli;Pan;0.2;SI;Ajonjoli | Ajonjolí | ajonjoli | pan de ajonjoli
+Pan de chocolate;Pan;0.65;SI;Pan de chocolate | Pan chocolate | pan choco | Chocolate pan
+Empanada de queso;Pan;0.4;SI;Empanada | Empanadas | empanada | empanada de queso | Empanada queso
+Bohemio;Pan;0.5;SI;Bohemio | Bohemios | boemio | Boemios | bohemio
+Molde;Pan;1.5;SI;Molde | Moldes | Pan de molde | molde | Masa madre molde
+Bizcocho;Pan;0.0667;NO;Bizcochos | Biscochos | bizcochos | Bizcocho | biscocho
+Guagua de pan;Temporada;1;SI;Guagua | Guaguas | guagua | Guahua | Guaguas de pan | guaguas
+Colada morada vaso;Temporada;1.1;NO;Colada morada | Vaso colada | colada | Colada vaso
+Colada morada litro;Temporada;5.5;NO;Colada morada litro | Litro colada | colada litro
+Tres leches;Pasteleria;1.75;NO;Tres leches | 3 leches | tres leches | Postre 3 leches
+Torta de chocolate;Pasteleria;1.9;NO;Torta chocolate | Torta de chocolate | torta choco
+Cheesecake;Pasteleria;2.4;NO;Cheesecake | cheesecake | Chesscake | chescake
+Torta completa;Pasteleria;12;NO;Torta completa | Torta entera | torta completa
+Sanduche de pollo;Desayuno;2.25;NO;Sanduche de pollo | Sanduche pollo | Sanduche/pollo | sanduche pollo
+Sanduche mixto;Desayuno;2;NO;Sanduche mixto | Sanduche/mixto | sanduche mixto
+Continental;Desayuno;2.75;NO;Continental | continental | Desayuno continental
+Bolon mixto;Desayuno;2.5;NO;Bolon mixto | Bolón mixto | bolon mixto | Bolón
+Avocado toast;Desayuno;2.5;NO;Avocado toast | Avocado | avocado toast
+El Legado;Desayuno;2.5;NO;El Legado | Legado | el legado
+Ranchero;Desayuno;3.25;NO;Ranchero | ranchero | Desayuno ranchero
+Omelet;Desayuno;2.5;NO;Omelet | omelet | Omelette
+Light;Desayuno;3;NO;Light | light | Desayuno light
+Humita;Desayuno;2;NO;Humita | Humitas | humita | humitas
+Jugo de naranja;Bebida;1.5;NO;Jugo de naranja | Jugo naranja | jugo naranja
+Jugo;Bebida;1;NO;Jugo | Jugo mora | Jugo melon | Jugo naranjilla
+Batido;Bebida;1.5;NO;Batido | Batidos | batido | Batido platano
+Cafe americano;Bebida;1.25;NO;Cafe americano | Café americano | cafe | Americano
+Capuchino;Bebida;1.5;NO;Capuchino | capuchino | Capucchino
+Chocolate;Bebida;1.5;NO;Chocolate | chocolate caliente | Chocolate caliente

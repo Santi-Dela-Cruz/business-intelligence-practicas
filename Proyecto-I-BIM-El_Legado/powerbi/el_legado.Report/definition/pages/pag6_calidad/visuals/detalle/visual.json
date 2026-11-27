@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "detalle",
+  "position": {
+    "x": 650,
+    "y": 74,
+    "z": 7000,
+    "height": 636,
+    "width": 610,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "rechazos"
+                    }
+                  },
+                  "Property": "origen"
+                }
+              },
+              "queryRef": "rechazos.origen",
+              "nativeQueryRef": "origen"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "rechazos"
+                    }
+                  },
+                  "Property": "motivo"
+                }
+              },
+              "queryRef": "rechazos.motivo",
+              "nativeQueryRef": "motivo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "rechazos"
+                    }
+                  },
+                  "Property": "id_registro"
+                }
+              },
+              "queryRef": "rechazos.id_registro",
+              "nativeQueryRef": "id_registro"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "rechazos"
+                    }
+                  },
+                  "Property": "fila"
+                }
+              },
+              "queryRef": "rechazos.fila",
+              "nativeQueryRef": "fila"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Detalle auditable de rechazos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
